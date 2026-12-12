@@ -43,7 +43,7 @@ Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during t
 
 MAIN-01 is intended for daily computing, development, administration of DARKSTAR systems, dashboards, temporary labs, and later streaming. Its current role is an operator workstation; long-running household services and specialized isolated workloads belong on their designated systems.
 
-Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Next work includes testing recovery media around the deferred Secure Boot dbx update, verifying an independent backup and restore, checking stability and peripherals, and finishing the firewall, application, and acceptance reviews. Streaming and Windows 10 file audit/migration are later work.
+Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Next work includes testing recovery media around the deferred Secure Boot dbx update, verifying an independent backup and restore, checking stability and peripherals, and finishing the firewall, application, and acceptance reviews. Streaming remains later work. The Windows 10 migration audit was attempted on December 12 but deferred because the source workstation produced no display; see the [commissioning checkpoint](docs/build/commissioning-journal.md#entry-003--legacy-workstation-migration-checkpoint-2026-12-12).
 
 ## Project records
 

@@ -71,3 +71,7 @@ Timeshift's first setup selected `/boot` and produced no snapshot. The target wa
 A later BIOS reading showed CPU 42°C and motherboard 32°C, assessed as normal at that time. Earlier CPU temperature rise in BIOS prompted cooling checks. No sustained-load thermal test is recorded.
 
 See [hardware assembly and first POST](../build/build-day.md) and [desktop/display configuration](desktop.md) for the troubleshooting and customization history.
+
+## December 13 follow-up
+
+The initial deployment observations above are historical. [Current acceptance](../testing/test-plan.md) records successful disposable live VM, Wireshark, Nextcloud, recovery USB/dbx and short-load tests. [Floci](../operations/floci.md) is now operational on Docker Engine/Compose. Independent recovery remains open.

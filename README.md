@@ -14,7 +14,7 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 
 ## Current baseline
 
-**Last user-confirmed commissioning work:** 2026-12-06.
+**Last user-confirmed commissioning work:** 2026-12-13.
 
 | Area | Recorded state |
 |---|---|
@@ -31,19 +31,23 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 | Kernel | 7.0.0-44-generic in the follow-up; 6.14.0-37-generic at installation |
 | Displays | Two 1920×1080 displays at 60 Hz; login-screen order fix was reboot-tested |
 
-The user-confirmed baseline includes BIOS protections, the recommended NVIDIA driver, cleared software updates, a verified QEMU/KVM connection, a first Timeshift snapshot, and desktop customization. The snapshot is not an independent backup, VM creation has not been tested, and sustained-load thermal validation remains open.
+The user-confirmed baseline includes BIOS protections, the recommended NVIDIA driver, cleared software updates, a verified QEMU/KVM connection, a first Timeshift snapshot, and desktop customization. The snapshot is not an independent backup, a disposable live VM boot and network test passed, and short CPU, memory and GPU load tests passed; extended uptime remains open.
 
 ## Installed applications recorded
 
 ChatGPT Desktop, Slack, VS Code, Git, VLC, Discord, OBS Studio, Flameshot, LibreOffice, GitHub CLI, AWS CLI, Azure CLI, Tailscale, Virtual Machine Manager/QEMU/KVM, Claude Desktop, Claude Code, OpenRGB, Timeshift, Nmap, and Zenmap are recorded as installed or verified. See the detailed deployment record for versions and limits.
 
-Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during the December 5–6 session. Tailscale was authenticated, and scoped SSH access and denial checks were recorded. GitHub SSH and CLI sign-in and a repository clone were verified. Claude permissions and cloud sign-ins or functional checks remain open. DBeaver, Remmina, and Nextcloud Desktop with Nemo integration were recorded installed, with service connectivity untested. Docker remains deferred for HOST-01.
+Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during the December 5–6 session. Tailscale was authenticated, and scoped SSH access and denial checks were recorded. GitHub SSH and CLI sign-in and a repository clone were verified. Claude permissions and cloud sign-ins or functional checks remain open. DBeaver, Remmina, and Nextcloud Desktop with Nemo integration were recorded installed, with Nextcloud connectivity and synchronization tested after correcting certificate trust and a stale antivirus socket bind. Docker Engine and Compose are installed for the commissioned four-provider Floci lab; household services remain designated for HOST-01.
 
 ## Scope and next work
 
 MAIN-01 is intended for daily computing, development, administration of DARKSTAR systems, dashboards, temporary labs, and later streaming. Its current role is an operator workstation; long-running household services and specialized isolated workloads belong on their designated systems.
 
-Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Next work includes testing recovery media around the deferred Secure Boot dbx update, verifying an independent backup and restore, checking stability and peripherals, and finishing the firewall, application, and acceptance reviews. Streaming remains later work. The Windows 10 migration audit was attempted on December 12 but deferred because the source workstation produced no display; see the [commissioning checkpoint](docs/build/commissioning-journal.md#entry-003--legacy-workstation-migration-checkpoint-2026-12-12).
+Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Recovery USB boot passed before and after the Secure Boot dbx update to 20260707; short CPU, memory and GPU tests passed. Independent backup and restore await the disaster recovery plan; extended uptime, gamepad troubleshooting, live cloud authentication and final acceptance remain open. Streaming remains later work. The Windows 10 migration audit was attempted on December 12 but deferred because the source workstation produced no display; see the [commissioning checkpoint](docs/build/commissioning-journal.md#entry-003--legacy-workstation-migration-checkpoint-2026-12-12).
+
+## Local cloud engineering
+
+[Floci operational baseline](docs/operations/floci.md) — AWS, Azure, GCP and OCI storage lifecycle, persistence, restricted laptop access and reboot recovery verified. See the [cloud portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) for engineering evidence.
 
 ## Project records
 

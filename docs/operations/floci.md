@@ -2,6 +2,8 @@
 
 **Commissioned:** 2026-12-13 · DARKSTAR-MAIN-01
 
+This environment supports local learning, lab work and experimentation, not production cloud equivalence.
+
 One Docker Engine 29.10.2 / Compose 5.8.1 deployment serves AWS, Azure, GCP, OCI and the unified UI. The consolidated Compose file lives at `/opt/stacks/floci/compose.yaml`; prior fragments are retained locally in config-backup. All images are digest-pinned, four named data volumes are persistent, restart policy is unless-stopped, and no Docker socket is mounted.
 
 | Service | Loopback port |
@@ -30,4 +32,4 @@ All four storage APIs passed creation, upload, retrieval/content comparison, con
 
 Manual LUKS unlock is required after reboot. Independent backup and restore remain pending the disaster recovery plan. NetBird migration requires retesting. Advanced cloud services and production IAM behavior are not validated.
 
-[Cloud engineering case study](https://github.com/scott-renny/cloud-engineering-portfolio/blob/main/multi-cloud/floci/README.md).
+[Cloud engineering case study](https://github.com/scott-renny/darkstar-clouds/blob/main/multi-cloud/floci/README.md).

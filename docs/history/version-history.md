@@ -40,9 +40,13 @@ The MSI RTX 3060 Ventus 2X 12G OC V1 remains a staged future primary GPU.
 
 The [commissioning record](../build/commissioning-journal.md#entry-002--security-configuration-and-validation) adds scoped SSH tests, LUKS slot verification, cloud tooling, and the first NVMe SMART reading.
 
+### December 13 follow-up
+
+See [validation](../testing/test-plan.md) and [Floci operations](../operations/floci.md) for short hardware tests, recovery USB/dbx, disposable VM, Nextcloud, Wireshark and four-provider lab results.
+
 ### Acceptance state
 
-The workstation reaches the Linux Mint desktop and has several core applications installed. It is not yet documented as fully hardened or accepted. Sustained-load thermal and memory testing, backup restoration and independent backup, full authentication, VM creation, peripheral integration, broader firewall/security review, recovery media and Secure Boot dbx validation, and final acceptance remain open.
+The workstation reaches the Linux Mint desktop and has several core applications installed. It is not yet documented as fully hardened or accepted. Extended uptime, independent backup/restore, live cloud authentication, remaining peripherals, broader security assurance and final acceptance remain open.
 
 ## Superseded planning
 
@@ -50,4 +54,4 @@ Earlier versions described Fedora KDE, Ryzen 9 9900X, 64 GB RAM, 2 TB NVMe, and 
 
 ## Future work
 
-The staged RTX 3060 upgrade, broader display plan, ecosystem administration, secure access, independent recovery, and streaming remain future work. Docker is reserved for HOST-01 in the current system plan.
+The staged RTX 3060 upgrade, broader display plan, ecosystem administration, secure access, independent recovery, and streaming remain future work. Docker is installed on MAIN-01 for Floci; household hosting remains planned for HOST-01.

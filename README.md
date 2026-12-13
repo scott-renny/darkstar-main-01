@@ -9,11 +9,11 @@
 ![status: commissioning](https://img.shields.io/badge/status-commissioning-d97706?style=flat-square)
 ![platform: Linux Mint 22.3 Cinnamon](https://img.shields.io/badge/platform-Linux%20Mint%2022.3%20Cinnamon-22d3ee?style=flat-square)
 
-[License](LICENSE)
+[Acceptance](docs/testing/test-plan.md) · [Architecture](docs/platform/architecture.md) · [Runbooks](docs/operations/README.md) · [Journal](docs/build/commissioning-journal.md) · [License](LICENSE)
 
 </div>
 
-This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. The workstation is operational. Final commissioning and acceptance remain in progress.
+This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Final commissioning and acceptance remain in progress.
 
 ## Current baseline
 
@@ -36,6 +36,17 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 
 The user-confirmed baseline includes BIOS protections, the recommended NVIDIA driver, cleared software updates, a verified QEMU/KVM connection, a first Timeshift snapshot, and desktop customization. The snapshot is not an independent backup, a disposable live VM boot and network test passed, and short CPU, memory and GPU load tests passed; extended uptime remains open.
 
+## Engineering capability status
+
+| Capability | Status |
+|---|---|
+| Daily desktop and development | Operational, scoped validation |
+| Local virtualization | Live guest boot and networking verified |
+| Local cloud learning | Floci storage lifecycle and restricted remote access verified |
+| Remote administration | Tailscale and scoped SSH verified; NetBird migration planned |
+| Independent recovery | Pending DARKSTAR-GRC DRP decision |
+| Streaming and final acceptance | Open |
+
 ## Installed applications recorded
 
 ChatGPT Desktop, Slack, VS Code, Git, VLC, Discord, OBS Studio, Flameshot, LibreOffice, GitHub CLI, AWS CLI, Azure CLI, Tailscale, Virtual Machine Manager/QEMU/KVM, Claude Desktop, Claude Code, OpenRGB, Timeshift, Nmap, and Zenmap are recorded as installed or verified. See the detailed deployment record for versions and limits.
@@ -50,7 +61,7 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 
 ## Local cloud engineering
 
-[Floci operational baseline](docs/operations/floci.md) — AWS, Azure, GCP and OCI storage lifecycle, persistence, restricted laptop access and reboot recovery verified. See the [cloud portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) for engineering evidence.
+[Floci operational baseline](docs/operations/floci.md) — AWS, Azure, GCP and OCI storage lifecycle, persistence, restricted laptop access and reboot recovery verified. See the [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) for engineering evidence.
 
 ## Project records
 
@@ -73,6 +84,10 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 - [Milestones](docs/planning/milestones.md)
 - [Version and lifecycle history](docs/history/version-history.md)
 - [Changelog](CHANGELOG.md)
+
+## Related program records
+
+[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Public governance methodology](https://scott-renny.github.io/governance/)
 
 ## Security and privacy
 

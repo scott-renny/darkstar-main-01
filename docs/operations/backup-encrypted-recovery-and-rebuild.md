@@ -3,7 +3,9 @@
 **Status:** Planned  
 **Owner:** MAIN-01 Operations  
 **Version:** 0.1  
-**Last reviewed:** 2026-08-14
+**Last reviewed:** 2026-12-13
+
+Independent backup implementation awaits the DARKSTAR-GRC disaster recovery plan decision. Same-disk Timeshift snapshots are not independent backups. The procedures below are proposed, not an approved backup implementation.
 
 ## Purpose
 
@@ -24,7 +26,7 @@ Repository locations, passwords, encryption material, private hostnames, address
 5. Restore a representative file into an isolated temporary directory.
 6. Compare its hash or content with the trusted source.
 7. Remove the temporary restored copy after evidence is recorded.
-8. Confirm backup-age monitoring and Wazuh visibility.
+8. Confirm backup-age monitoring and, if enrolled, Wazuh visibility.
 
 ## LUKS recovery readiness
 
@@ -59,7 +61,7 @@ sudo cryptsetup luksDump /dev/<verified-device>
 3. Verify current Linux Mint installation media using official signing material and checksums.
 4. Install in UEFI mode with the approved LUKS-backed layout and standard daily user.
 5. Apply updates and validate Secure Boot, AppArmor, UFW, and listening services.
-6. Re-enroll Wazuh using a new approved identity and close temporary enrollment access.
+6. If Wazuh enrollment is approved and applicable, enroll using a new approved identity and close temporary enrollment access.
 7. Restore only reviewed data through the selective-restore procedure.
 8. Rebuild hardware-key registrations and applications deliberately.
 9. Complete a new backup and isolated restore.
@@ -67,7 +69,7 @@ sudo cryptsetup luksDump /dev/<verified-device>
 
 ## Stop conditions
 
-Stop for uncertain target storage, failed media verification, unavailable recovery material, malware detection, untrusted snapshots, missing Wazuh telemetry, failed restore comparison, or pressure to restore an entire legacy profile.
+Stop for uncertain target storage, failed media verification, unavailable recovery material, malware detection, untrusted snapshots, missing required telemetry, failed restore comparison, or pressure to restore an entire legacy profile.
 
 ## Validation gate
 

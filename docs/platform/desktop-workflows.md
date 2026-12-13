@@ -1,45 +1,5 @@
-# Desktop & Workflow Environment
+# Cinnamon desktop workflows
 
-This workstream absorbs the intended scope of the discontinued Project Hydra.
+Two 1920×1080 displays at 60 Hz, independent panels, DARKSTAR wallpaper, red theme, clock/date and screenshot shortcut are configured. The LightDM monitor-order fix and OpenRGB profile survived reboot. See [desktop configuration](../configuration/desktop.md).
 
-## Goals
-
-- Make six displays useful rather than merely connected.
-- Provide stable Cinnamon layouts for engineering, COC operations, research, infrastructure, and streaming.
-- Restore workflows after reboot and display changes.
-- Teach and preserve understandable Linux Mint/Cinnamon configuration.
-- Keep sanitized configuration version-controlled.
-
-## Planned modes
-
-### Engineering
-
-IDE/editor, terminals, documentation, source control, containers, and local testing.
-
-### Cybersecurity and COC
-
-Wazuh, Grafana, UniFi, authorized dashboards, investigation notes, logs, terminals, and communication.
-
-### Infrastructure
-
-Ansible, Kubernetes, cloud/IaC, remote administration, repository and change tracking.
-
-### Research and study
-
-References, notes, course material, terminal, and lab access.
-
-### Streaming
-
-OBS, capture preview, chat, controls, monitoring, and documentation. Implemented last.
-
-## Implementation direction
-
-- Cinnamon activities and virtual desktops
-- KWin window rules and shortcuts
-- Konsole and tmux workflows
-- Application launchers
-- Version-controlled sanitized configuration
-- Backup and recovery documentation
-- Reduced-display safe mode
-
-Do not copy Hydra's abandoned Windows 10/PowerShell assumptions into Linux Mint.
+Use Cinnamon-native window management and launchers for engineering, study, administration and dashboards. Add workspaces or displays only when useful. Streaming and capture configuration remain future work. Preserve a reduced-display recovery path; sleep/resume behavior remains untested.

@@ -201,3 +201,11 @@ On 2026-12-12, the legacy Windows 10 desktop was reconnected after approximately
 ## Entry 004 — Laptop remote-access follow-up (2026-12-12)
 
 The designated Windows laptop was renamed DARKSTAR-LT-01; overlay identity was retained and Atlas access passed. MAIN-01 was offline, so its SSH path was not retested. The laptop configuration still selects a public identity file, consistent with the previously documented Bitwarden agent arrangement in Entry 002. The native Windows OpenSSH agent was intentionally disabled during that commissioning session. Verify the Bitwarden agent, vault unlock and intended identity before changing credentials; repeat the authorized login and relevant denial tests when MAIN-01 is available. No workstation-side changes were made.
+
+## Entry 005 — December 13 commissioning and Floci
+
+Short CPU, memory and GPU tests passed; see [benchmark evidence](../testing/benchmarks.md). Recovery USB boot passed before and after dbx 20260707; fwupd initially reported expected version versus null, but subsequent device inventory confirmed the target version. Cause of the historical verification error is unconfirmed. Disposable Mint VM boot and networking passed; no persistent guest disk tested. Non-root Wireshark capture passed. A failed casper-md5check unit referenced missing live-media files; disabling the obsolete check and resetting failure returned zero failed units. Package checks passed.
+
+Nextcloud certificate trust was corrected using the verified internal CA rather than bypassing TLS. Upload then failed closed because the antivirus socket bind pointed to an obsolete inode. Restarting the application container restored sync; permanent directory-bind correction remains unverified. Core peripherals were moved; Bluetooth gamepad bonding/connectivity remains unresolved. Overnight black-screen cause remains unconfirmed; extended uptime testing open.
+
+[Floci operations](../operations/floci.md) records Docker installation, digest-pinned four-provider stack, restricted SSH forwarding, transient authentication failure, persistence and reboot tests, and cleanup. Independent recovery is deferred by owner until DRP decisions. See [current acceptance](../testing/test-plan.md).

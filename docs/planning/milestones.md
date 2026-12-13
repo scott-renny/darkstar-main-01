@@ -2,7 +2,7 @@
 
 **System:** DARKSTAR-MAIN-01  
 **Status:** Installed desktop; commissioning and acceptance in progress.  
-**Evidence baseline:** User-confirmed work through 2026-12-06. See the [December 5–6 commissioning follow-up](../build/commissioning-journal.md#entry-002--security-configuration-and-validation).
+**Evidence baseline:** User-confirmed work through 2026-12-13. See the [December 5–6 commissioning follow-up](../build/commissioning-journal.md#entry-002--security-configuration-and-validation).
 
 ## 1. Hardware, firmware, and first POST
 
@@ -12,8 +12,10 @@
 - [x] Record BIOS 2.A40 and the BIOS-protection settings.
 - [x] Enable Secure Boot and enroll the needed CA/module-signing keys for the NVIDIA driver path.
 - [x] Capture a point-in-time NVMe SMART health reading.
-- [ ] Complete memory and sustained-load stability testing.
-- [ ] Record sustained-load thermal results and confirm final cooler/fan wiring.
+- [x] Complete short CPU, memory and GPU load tests.
+- [ ] Extended uptime and combined-load assurance.
+- [x] Record short-load thermal results.
+- [ ] Individually verify cooler/fan operation.
 
 ## 2. Linux Mint deployment
 
@@ -34,16 +36,18 @@
 - [x] Authenticate Tailscale and apply the interim access policy.
 - [x] Record AWS, Azure, and Google Cloud CLI installations.
 - [ ] Complete Claude authentication/MCP permissions and cloud sign-in/functional checks.
-- [ ] Create and validate a VM; VM creation is not yet tested.
+- [x] Boot disposable live VM and verify networking.
 - [x] Verify GitHub SSH and CLI authentication and clone a repository from the workstation.
-- [ ] Validate DBeaver, Nextcloud, Remmina, and Wireshark in their intended workflows.
-- [x] Defer Docker on MAIN-01; it is planned for HOST-01.
+- [x] Verify Nextcloud sync and non-root Wireshark capture.
+- [ ] Validate DBeaver and Remmina workflows.
+- [x] Install Docker and commission Floci; household hosting remains planned for HOST-01.
 
 ## 4. Recovery and system protection
 
 - [x] Correct Timeshift's initial `/boot` target selection to RSYNC on the encrypted root and create a first snapshot.
-- [ ] Create the final Timeshift snapshot and perform a restore test.
-- [ ] Boot recovery media and validate compatibility around the deferred Secure Boot dbx update.
+- [x] Create commissioning Timeshift snapshot.
+- [ ] Test restore under DRP.
+- [x] Boot recovery media before and after Secure Boot dbx update.
 - [ ] Configure and test an independent backup target.
 - [ ] Review firewall policy and complete security hardening.
 - [ ] Complete thermal, memory, and broader system acceptance tests.
@@ -62,7 +66,7 @@
 - [x] Verify key-based access from the designated laptop to the workstation and record the scoped denial tests.
 - [x] Verify direct key-based access to the legacy server from the workstation and laptop.
 - [ ] Revisit the legacy compatibility grant and evaluate the planned NetBird migration.
-- [ ] Apply the temporary MAIN-01 Wi-Fi / LT-01 Ethernet arrangement and test connectivity.
+- [x] MAIN-01 Wi-Fi and Atlas connectivity verified; Ethernet reassigned to Atlas pending HOST-01.
 - [ ] Complete the Windows 10 data audit and migration after MAIN-01 commissioning.
 - [ ] Configure streaming after core stability and security acceptance.
 - [ ] Complete acceptance review and document cutover readiness.

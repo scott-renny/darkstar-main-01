@@ -1,7 +1,7 @@
 # NVIDIA and Display Recovery
 
 **Status:** Planned  
-**Owner:** Cerberus Operations  
+**Owner:** MAIN-01 Operations  
 **Version:** 0.1  
 **Last reviewed:** 2026-08-14
 
@@ -42,4 +42,4 @@ Stop for firmware uncertainty, repeated GPU resets, signs of hardware damage, re
 
 ## Validation gate
 
-This runbook remains Planned until a controlled graphical failure is recovered through the text console and known-good kernel path with all six displays and required acceleration validated.
+This runbook remains Planned until a controlled graphical failure is recovered through the text console and known-good kernel path with all installed displays and required acceleration validated.

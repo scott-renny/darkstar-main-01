@@ -1,5 +1,11 @@
 # Decision Log
 
+## Current decisions — December 13, 2026
+
+The original ADRs below are historical. ADR-003 through 007, 010–013 and the earlier display/cluster assumptions are superseded by DARKSTAR MAIN-01's right-sized deployment. ADR-014 PSU is installed; ADR-015 UPS acquisition is unconfirmed. Current hardware and scope are in [requirements](requirements.md) and [parts list](parts-list.md). Local Docker for Floci is approved; no Kubernetes cluster. Tailscale remains interim until NetBird migration. Independent recovery awaits DRP. ARES is a separate planned two-host lab, not an approved reuse of the old desktop.
+
+## Historical ADRs
+
 ## ADR-001: Build rather than buy
 
 **Status:** Accepted  

@@ -51,6 +51,14 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 
 ## Project records
 
+- [Current acceptance matrix](docs/testing/test-plan.md)
+- [Measured benchmarks](docs/testing/benchmarks.md)
+- [Installed parts](docs/planning/parts-list.md)
+- [Current architecture](docs/platform/architecture.md)
+- [Operations runbooks](docs/operations/README.md)
+- [December 13 journal](https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html)
+
+
 - [Commissioning journal](docs/build/commissioning-journal.md)
 - [December 5–6 security, configuration, and validation](docs/build/commissioning-journal.md#entry-002--security-configuration-and-validation)
 - [Public portfolio journal entry](https://scott-renny.github.io/journal/building-darkstar-main-01.html)

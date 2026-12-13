@@ -1,6 +1,6 @@
-# Cerberus Operations Runbooks
+# MAIN-01 Operations Runbooks
 
-These procedures govern recurring maintenance, recovery, monitoring, and incident actions for the Linux Mint Cinnamon workstation. They are planning baselines until Cerberus is installed and each procedure passes its validation gate.
+These procedures govern recurring maintenance, recovery, monitoring, and incident actions for the Linux Mint Cinnamon workstation. MAIN-01 is operational; planned procedures remain unvalidated until their gates pass.
 
 ## Status model
 
@@ -9,7 +9,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 | Planned | Procedure is documented before the platform is available |
 | Draft | Platform exists and the procedure is ready for a controlled test |
 | Lab Validated | Positive, failure, and recovery paths passed with sanitized evidence |
-| Operational | Approved for routine Cerberus use |
+| Operational | Approved for routine MAIN-01 use |
 | Retired | Superseded or no longer applicable |
 
 ## Runbooks
@@ -23,6 +23,8 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 | [NVIDIA and Display Recovery](nvidia-display-recovery.md) | Planned | graphical failure recovered through a prior kernel or validated driver path |
 | [Hardware Security-Key Recovery](hardware-security-key-recovery.md) | Planned | primary-key loss simulated with a tested backup factor |
 
+| [Floci operations](floci.md) | Operational (scoped) | Four-provider storage and remote reboot tests passed |
+
 ## Operating rules
 
 - Record a change or incident identifier, operator, start time, expected outcome, and rollback point.
@@ -30,4 +32,4 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 - Never publish credentials, recovery material, serial numbers, private addresses, enrollment secrets, or raw system exports.
 - Stop when the target device, storage device, package transaction, or recovery point is uncertain.
 - Preserve evidence before destructive repair when compromise is possible.
-- Keep Cerberus-specific commands here and link to them from the wider COC incident playbooks.
+- Keep MAIN-01-specific commands here and link to them from the wider DARKSTAR incident playbooks.

@@ -1,13 +1,13 @@
 # Endpoint Isolation and Reconnection
 
 **Status:** Planned  
-**Owner:** COC Incident Lead and Cerberus Operations  
+**Owner:** DARKSTAR incident owner and MAIN-01 Operations  
 **Version:** 0.1  
 **Last reviewed:** 2026-08-14
 
 ## Purpose
 
-Isolate Cerberus during suspected compromise without destroying evidence, then reconnect it only after an approved integrity and recovery decision.
+Isolate MAIN-01 during suspected compromise without destroying evidence, then reconnect it only after an approved integrity and recovery decision.
 
 ## Isolation
 
@@ -40,7 +40,7 @@ Before reconnecting, require:
 - incident-lead approval;
 - malware and persistence disposition;
 - current Linux Mint and application updates;
-- AppArmor Enforcing and firewalld active;
+- AppArmor Enforcing and UFW active;
 - reviewed listening services;
 - valid Wazuh telemetry;
 - backup and representative restore success;

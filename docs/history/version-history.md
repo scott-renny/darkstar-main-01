@@ -1,5 +1,8 @@
 # Version and Lifecycle History
 
+**Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
+
+
 ## DARKSTAR-MAIN-01 — initial deployed and commissioning baseline
 
 The former Project Cerberus workstation project now documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control node for the DARKSTAR ecosystem.

@@ -5,13 +5,16 @@ All notable changes to the DARKSTAR-MAIN-01 build and commissioning record are d
 ## [Unreleased]
 
 ### Added
+- December 13 repository audit: corrected hardware, architecture, cost, security and acceptance baselines; recorded benchmarks, firmware, VM, sync and Floci evidence.
+- Added Floci operational record and December 13 commissioning checkpoint.
+
 - Recorded the December 5–6 SSH validation, Bitwarden agent troubleshooting, interim Tailscale policy, LUKS slot tests, cloud/Steam additions, and NVMe SMART results.
 - Added a detailed MAIN-01 commissioning journal covering the build through December 5, including symptoms, troubleshooting actions, fixes, verification, and unresolved tests.
 - Added desktop/display documentation for the LightDM monitor-order fix and OpenRGB limitations.
 
 ### Changed
 - Reconciled the hardware, Linux Mint, Secure Boot/MOK, BIOS, application, KVM, Timeshift, and desktop records with the user-confirmed installation and commissioning history.
-- Updated the acceptance scope to reflect the specific SSH and LUKS passes. Recovery media boot, Secure Boot dbx, independent backup and restore, VM creation, hardware stability, and broader hardening remain open.
+- Updated the acceptance scope to reflect the specific SSH and LUKS passes. At the December 5–6 cutoff, recovery media, dbx, VM and load testing remained open; December 13 scoped checks subsequently passed. Independent recovery and broader assurance remain open.
 - Replaced the superseded Ryzen 9/64 GB/2 TB/Fedora plan with the installed Ryzen 5 9600X/32 GB/1 TB/RTX 3050/Linux Mint 22.3 baseline.
 
 ## [0.2.0] — Superseded Fedora planning baseline

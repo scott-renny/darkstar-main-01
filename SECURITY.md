@@ -8,7 +8,7 @@ This repository documents a personal workstation and must remain safe for public
 - Private keys, certificates, VPN profiles, or environment files
 - Serial numbers, invoices containing personal details, or device identifiers
 - Public IP addresses or detailed private network addressing
-- Hostnames, usernames, Wi-Fi details, or unsanitized configuration exports
+- Private hostnames (public project labels are permitted), usernames, Wi-Fi details, or unsanitized configuration exports
 - Screenshots containing notifications, account details, or browser sessions
 - Live malware or suspicious samples
 

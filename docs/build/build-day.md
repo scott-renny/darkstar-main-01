@@ -38,6 +38,10 @@ The full ordering of each small action was not preserved in the contemporaneous 
 
 The GPU fans were observed spinning. A later BIOS inventory showed the Ryzen CPU at about 3.90 GHz, 32 GB memory at 4800 MT/s, and firmware dated 2025-06-19.
 
+## Subsequent reconciliation
+
+The first two attempts had CPU and DRAM debug LEDs lit. Both CPU power sockets were found empty; the supplied EPS cable was connected to CPU_PWR1. Cooling was separated into pump on PUMP_SYS1, radiator fans on CPU_FAN1 and case hub on SYS_FAN1. POST succeeded after these changes and GPU HDMI connection. Missing EPS power is the strongest explanation, not an isolated causal test. This supersedes the intermediate wiring account above. See [December 13 tests](../testing/benchmarks.md) for later thermal and memory results.
+
 ## BIOS and firmware
 
 The recorded BIOS configuration audit enabled Fan Fail Warning, CPU Over Temperature Alert, System Power Fault Protection, SVM, IOMMU, and Pre-boot DMA Protection. MSI Driver Utility Installer was disabled. The settings were reported to persist after restart.

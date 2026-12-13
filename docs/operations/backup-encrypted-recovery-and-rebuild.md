@@ -1,13 +1,13 @@
 # Backup, Encrypted Recovery, and Rebuild
 
 **Status:** Planned  
-**Owner:** Cerberus Operations  
+**Owner:** MAIN-01 Operations  
 **Version:** 0.1  
 **Last reviewed:** 2026-08-14
 
 ## Purpose
 
-Protect approved Cerberus data, validate isolated restoration, recover access to LUKS-protected storage, and rebuild the workstation from a trusted baseline when integrity cannot be established.
+Protect approved MAIN-01 data, validate isolated restoration, recover access to LUKS-protected storage, and rebuild the workstation from a trusted baseline when integrity cannot be established.
 
 ## Scope
 
@@ -58,7 +58,7 @@ sudo cryptsetup luksDump /dev/<verified-device>
 2. Confirm the rebuild decision and positively identify the destination disk.
 3. Verify current Linux Mint installation media using official signing material and checksums.
 4. Install in UEFI mode with the approved LUKS-backed layout and standard daily user.
-5. Apply updates and validate Secure Boot, AppArmor, firewalld, and listening services.
+5. Apply updates and validate Secure Boot, AppArmor, UFW, and listening services.
 6. Re-enroll Wazuh using a new approved identity and close temporary enrollment access.
 7. Restore only reviewed data through the selective-restore procedure.
 8. Rebuild hardware-key registrations and applications deliberately.

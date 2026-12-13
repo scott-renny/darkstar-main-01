@@ -1,5 +1,7 @@
 # Linux Mint Update and Rollback
 
+**Status:** Planned — routine updates have passed scoped checks; full rollback and independent recovery remain unvalidated.
+
 ## Purpose
 
 Apply Linux Mint, Ubuntu-base, kernel, Flatpak, firmware, and approved third-party updates with a verified backup, an explicit recovery path, and post-reboot security validation.
@@ -7,7 +9,7 @@ Apply Linux Mint, Ubuntu-base, kernel, Flatpak, firmware, and approved third-par
 ## Preconditions
 
 - The installed Linux Mint release is supported.
-- A recent backup has passed integrity checks.
+- For material changes, confirm a verified recovery point and independent backup where required. Independent backup implementation awaits the DRP; do not treat Timeshift as an independent copy. Urgent security updates require a scoped risk and rollback decision rather than indefinite deferral.
 - Encryption recovery material is available offline.
 - The recommended NVIDIA driver and current kernel are recorded.
 - No unresolved storage, package-manager, or security-control failure exists.
@@ -19,7 +21,7 @@ Apply Linux Mint, Ubuntu-base, kernel, Flatpak, firmware, and approved third-par
 3. Apply normal package updates through Update Manager or the supported `apt` workflow.
 4. Apply Flatpak and firmware updates separately so failures remain attributable.
 5. Reboot when the kernel, NVIDIA driver, firmware, or security updates require it.
-6. Validate login, all displays, networking, audio, encryption, AppArmor, UFW, Wazuh, Docker, backups, and representative engineering tools.
+6. Validate login, all displays, networking, audio, encryption, AppArmor, UFW, Wazuh if enrolled, Docker, available recovery points, and representative engineering tools.
 7. Record the update and validation result.
 
 ## Recovery

@@ -1,0 +1,33 @@
+# Floci local multi-cloud lab — operational baseline
+
+**Commissioned:** 2026-12-13 · DARKSTAR-MAIN-01
+
+One Docker Engine 29.10.2 / Compose 5.8.1 deployment serves AWS, Azure, GCP, OCI and the unified UI. The consolidated Compose file lives at `/opt/stacks/floci/compose.yaml`; prior fragments are retained locally in config-backup. All images are digest-pinned, four named data volumes are persistent, restart policy is unless-stopped, and no Docker socket is mounted.
+
+| Service | Loopback port |
+|---|---:|
+| UI | 4500 |
+| AWS | 4566 |
+| Azure | 4577 |
+| GCP | 4588 |
+| OCI | 4599 |
+
+## Operation
+
+On MAIN-01, run `cd /opt/stacks/floci && sudo docker compose ps`. Start with `sudo docker compose up -d`; inspect logs with `sudo docker compose logs --tail=100`. Do not remove volumes during routine maintenance. Review image digests and release notes before deliberate upgrades.
+
+On the authorized laptop, run `ssh floci` and keep the tunnel open. Open http://127.0.0.1:4500 locally; APIs use the same loopback ports as the host. Close the tunnel with Ctrl+C. No LAN or public port publication is required.
+
+## Security and troubleshooting
+
+The prior SSH baseline prohibited forwarding. Local TCP forwarding was enabled narrowly for the five loopback destinations; source and key restrictions remain, and remote, agent, X11 and Unix socket forwarding remain disabled. An unauthorized forwarding destination was denied. The restriction applies to SSH forwarding, not arbitrary actions by an interactive shell user. Emulator requests accepted unsigned calls, so the host and tunnel boundary is essential.
+
+The first tunnel attempt reported invalid public-key format and authentication failure. Key fingerprint and agent checks matched; verbose SSH later accepted the existing identity. Retrying succeeded without replacing keys; root cause unconfirmed. Preserve pre-change SSH backups and validate configuration before any reload. Roll back by restoring the previous forwarding restrictions if needed; rollback was not exercised.
+
+## Acceptance
+
+All four storage APIs passed creation, upload, retrieval/content comparison, container recreation persistence, remote retrieval after host reboot and deletion (HTTP 404). Docker, containerd, tailscaled and ssh were active after reboot; zero failed units. Four emulator health checks passed and browser UI access was confirmed; UI has no health check. Idle container memory was approximately 268 MiB at one observation, not a capacity benchmark.
+
+Manual LUKS unlock is required after reboot. Independent backup and restore remain pending the disaster recovery plan. NetBird migration requires retesting. Advanced cloud services and production IAM behavior are not validated.
+
+[Cloud engineering case study](https://github.com/scott-renny/cloud-engineering-portfolio/blob/main/multi-cloud/floci/README.md).

@@ -1,5 +1,8 @@
 <div align="center">
 
+**Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
+
+
 # DARKSTAR-MAIN-01
 ### Linux Mint Cinnamon workstation and engineering control node
 

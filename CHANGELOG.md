@@ -16,6 +16,8 @@ All notable changes to the DARKSTAR-MAIN-01 build and commissioning record are d
 - Added desktop/display documentation for the LightDM monitor-order fix and OpenRGB limitations.
 
 ### Changed
+- Modernized navigation and capability status, reconciled DARKSTAR-CLOUDS links, and aligned recovery and monitoring procedures with current dependencies.
+- Repository integrity review: 43 current files checked for relative file targets and limited credential patterns; no findings. Five recent guardrail runs succeeded before these final edits. External URLs, anchors, Git history and live acceptance were not comprehensively tested.
 - Reconciled the hardware, Linux Mint, Secure Boot/MOK, BIOS, application, KVM, Timeshift, and desktop records with the user-confirmed installation and commissioning history.
 - Updated the acceptance scope to reflect the specific SSH and LUKS passes. At the December 5–6 cutoff, recovery media, dbx, VM and load testing remained open; December 13 scoped checks subsequently passed. Independent recovery and broader assurance remain open.
 - Replaced the superseded Ryzen 9/64 GB/2 TB/Fedora plan with the installed Ryzen 5 9600X/32 GB/1 TB/RTX 3050/Linux Mint 22.3 baseline.

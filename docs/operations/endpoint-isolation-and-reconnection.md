@@ -40,9 +40,9 @@ Before reconnecting, require:
 - incident-lead approval;
 - malware and persistence disposition;
 - current Linux Mint and application updates;
-- AppArmor Enforcing and UFW active;
+- applicable AppArmor profiles reviewed and enforcing where required, and UFW active;
 - reviewed listening services;
-- valid Wazuh telemetry;
+- valid required telemetry, including Wazuh if enrolled;
 - backup and representative restore success;
 - credential rotation where required;
 - documented residual risk.

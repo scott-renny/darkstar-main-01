@@ -1,9 +1,11 @@
 # Wazuh Agent Health and Re-enrollment
 
 **Status:** Planned  
-**Owner:** Cerberus Operations  
+**Owner:** MAIN-01 Operations  
 **Version:** 0.1  
 **Last reviewed:** 2026-08-14
+
+Enrollment on MAIN-01 is not yet verified; this is a conditional runbook.
 
 ## Purpose
 
@@ -17,7 +19,7 @@ sudo journalctl -u wazuh-agent --since "1 hour ago" --no-pager
 sudo ss -tpn
 ```
 
-Validate on the manager that the expected Cerberus identity is active and recent events are arriving. Do not publish manager addresses, agent keys, enrollment credentials, or unredacted logs.
+Validate on the manager that the expected MAIN-01 identity is active and recent events are arriving. Do not publish manager addresses, agent keys, enrollment credentials, or unredacted logs.
 
 ## Recovery sequence
 
@@ -28,7 +30,7 @@ Validate on the manager that the expected Cerberus identity is active and recent
 5. If the local key or manager record is invalid, approve re-enrollment and revoke the superseded record.
 6. Open enrollment access only from the required trusted source and only for the enrollment window.
 7. Install the current manager-compatible Linux package from the official Wazuh repository.
-8. Enroll with the permanent Cerberus asset identity.
+8. Enroll with the permanent MAIN-01 asset identity.
 9. Close enrollment access immediately after a valid key is issued.
 10. Validate connection, inventory, file-integrity monitoring, configuration assessment, vulnerability visibility, and relevant journal collection.
 

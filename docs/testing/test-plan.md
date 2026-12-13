@@ -1,58 +1,22 @@
-# Cerberus Validation Test Plan
+# MAIN-01 validation and acceptance
 
-## Hardware and firmware
+| Area | Result as of December 13 |
+|---|---|
+| POST and encrypted boot | Passed observed boots; extended cold-boot/uptime assurance open |
+| CPU, memory, GPU | Short tests passed; [results](benchmarks.md); extended/combined load open |
+| Storage | SMART no critical warnings/media errors; performance not tested |
+| Firmware | Secure Boot dbx 20260707 confirmed; live USB boot before and after passed |
+| LUKS | Both slot-specific passphrase tests passed; alternate boot and independent restore open |
+| Desktop | Two displays, login ordering and RGB reboot persistence passed; resume open |
+| GitHub | SSH, CLI authentication and clone passed |
+| Wireshark | Non-root live capture passed |
+| KVM | Disposable live Mint guest boot and network passed; persistent disk untested |
+| Nextcloud | Sync passed after CA trust and stale antivirus socket correction; permanent socket fix unverified |
+| Docker/Floci | Four-provider storage lifecycle, persistence, restricted remote access and reboot passed |
+| SSH | Authorized login and scoped denial checks passed; NetBird migration open |
+| Security | UFW/AppArmor reviewed; broader assurance and Wazuh enrollment unverified |
+| Recovery | Timeshift snapshot created; independent backup/restore pending DRP |
+| Peripherals | Core desktop peripherals reported working; gamepad unresolved |
+| Live cloud, streaming | Not validated |
 
-| Area | Test | Pass condition | Result |
-|---|---|---|---|
-| POST | Repeated cold and warm boots | Reliable detection and boot | Pending |
-| Memory | Extended test before and after EXPO | Zero errors | Pending |
-| CPU | Sustained multicore load | Stable; acceptable temperatures | Pending |
-| Cooler | Pump/fan monitoring and sustained load | Correct operation; no leak/noise concern | Pending |
-| Primary GPU | Accelerated stress and compute test | Stable; no artifact or reset | Pending |
-| Secondary GPU | Display load and power-state test | Stable and correctly detected | Pending |
-| Storage | SMART/health and performance test | Healthy; expected range | Pending |
-| UPS | Load, USB monitoring, outage simulation | Clean detection and controlled shutdown | Pending |
-
-## Linux Mint platform
-
-| Area | Test | Pass condition | Result |
-|---|---|---|---|
-| Boot | Encrypted Linux Mint boot and login | Reliable and recoverable | Pending |
-| Updates | Kernel and package update/reboot | Returns to working desktop | Pending |
-| Firmware | fwupd/LVFS discovery where supported | Results documented | Pending |
-| NVIDIA | Driver, CUDA, and NVENC checks | Acceleration available | Pending |
-| Security | AppArmor, firewall, encryption, Secure Boot plan | Required controls active | Pending |
-| Recovery | Media and documented rollback | Representative recovery succeeds | Pending |
-
-## Six-display environment
-
-| Area | Test | Pass condition | Result |
-|---|---|---|---|
-| Detection | All six displays connected | All detected with correct identities | Pending |
-| Layout | Resolution, refresh, scale, orientation | Matches documented topology | Pending |
-| Persistence | Reboot and logout/login | Layout restored | Pending |
-| Power state | Sleep/wake where supported | Displays and devices recover | Pending |
-| Mixed workload | Dashboards, terminals, video, development | Stable across both GPUs | Pending |
-
-## Engineering and control node
-
-| Area | Test | Pass condition | Result |
-|---|---|---|---|
-| Git/Python | Representative repository and environment | Works without global-package pollution | Pending |
-| Docker | Rootless container build/run | Successful | Pending |
-| Distrobox | Representative alternate userspace | Works and remains removable | Pending |
-| Ansible | Check-mode against authorized test target | Expected, documented result | Pending |
-| Kubernetes | kubectl/Helm access | Authorized cluster query succeeds | Pending |
-| AWS/IaC | Identity/config validation without secrets in repo | Successful | Pending |
-| Optional VM | Disposable KVM/QEMU guest, if required | Starts, networks, and removes cleanly | Pending |
-
-## Streaming — final phase
-
-| Area | Test | Pass condition | Result |
-|---|---|---|---|
-| Capture | PS5/capture-card session | Stable video and audio | Pending |
-| OBS/NVENC | Representative stream/recording | No encoder overload or dropped frames | Pending |
-| Controls | Selected Stream Deck/community workflow | Required actions work | Pending |
-| Combined | Engineering dashboards plus streaming | Stable within thermal and power limits | Pending |
-
-Record tools, versions, duration, ambient temperature, settings, and observations.
+Final acceptance remains open. See [commissioning journal](../build/commissioning-journal.md) and [Floci operations](../operations/floci.md).

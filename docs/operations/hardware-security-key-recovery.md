@@ -1,13 +1,13 @@
 # Hardware Security-Key Recovery
 
 **Status:** Planned  
-**Owner:** Cerberus Identity Owner  
+**Owner:** MAIN-01 Identity Owner  
 **Version:** 0.1  
 **Last reviewed:** 2026-08-14
 
 ## Purpose
 
-Enroll and recover phishing-resistant authentication on Cerberus without creating a single-key lockout or publishing account-registration details.
+Enroll and recover phishing-resistant authentication on MAIN-01 without creating a single-key lockout or publishing account-registration details.
 
 ## Enrollment baseline
 

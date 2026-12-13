@@ -1,6 +1,6 @@
 # Contributing
 
-Project Cerberus Build is a personal engineering log. Suggestions may be submitted through issues or pull requests.
+DARKSTAR-MAIN-01 is a personal engineering log. Suggestions may be submitted through issues or pull requests.
 
 Contributions should:
 

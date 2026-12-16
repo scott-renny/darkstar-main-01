@@ -92,3 +92,5 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 ## Security and privacy
 
 This repository is public. Do not add passwords, recovery keys, serial numbers, order numbers, public IPs, private network details, unredacted host configuration, or unsanitized screenshots. See [SECURITY.md](SECURITY.md).
+
+Windows endpoint counterpart: [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) — Windows administration and shared cloud learning.

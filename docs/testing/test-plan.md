@@ -15,7 +15,7 @@
 | Docker/Floci | Four-provider storage lifecycle, persistence, restricted remote access and reboot passed |
 | SSH | Authorized login and scoped denial checks passed; NetBird migration open |
 | Security | UFW/AppArmor reviewed; broader assurance and Wazuh enrollment unverified |
-| Recovery | Timeshift snapshot created; independent backup/restore pending DRP |
+| Recovery | Timeshift snapshot created; private DRP design direction documented; independent backup/restore and approval pending |
 | Peripherals | Core desktop peripherals reported working; gamepad unresolved |
 | Live cloud, streaming | Not validated |
 

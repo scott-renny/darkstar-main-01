@@ -44,7 +44,7 @@ The user-confirmed baseline includes BIOS protections, the recommended NVIDIA dr
 | Local virtualization | Live guest boot and networking verified |
 | Local cloud learning | Floci storage lifecycle and restricted remote access verified |
 | Remote administration | Tailscale and scoped SSH verified; NetBird migration planned |
-| Independent recovery | Pending DARKSTAR-GRC DRP decision |
+| Independent recovery | DRP design direction documented; storage, approved implementation and restore pending |
 | Streaming and final acceptance | Open |
 
 ## Installed applications recorded
@@ -57,7 +57,7 @@ Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during t
 
 MAIN-01 is intended for daily computing, development, administration of DARKSTAR systems, dashboards, temporary labs, and later streaming. Its current role is an operator workstation; long-running household services and specialized isolated workloads belong on their designated systems.
 
-Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Recovery USB boot passed before and after the Secure Boot dbx update to 20260707; short CPU, memory and GPU tests passed. Independent backup and restore await the disaster recovery plan; extended uptime, gamepad troubleshooting, live cloud authentication and final acceptance remain open. Streaming remains later work. The Windows 10 migration audit was attempted on December 12 but deferred because the source workstation produced no display; see the [commissioning checkpoint](docs/build/commissioning-journal.md#entry-003--legacy-workstation-migration-checkpoint-2026-12-12).
+Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Recovery USB boot passed before and after the Secure Boot dbx update to 20260707; short CPU, memory and GPU tests passed. The private DRP design direction is documented; independent backup requires capacity, authorization and measured restore acceptance; extended uptime, gamepad troubleshooting, live cloud authentication and final acceptance remain open. Streaming remains later work. The Windows 10 migration audit was attempted on December 12 but deferred because the source workstation produced no display; see the [commissioning checkpoint](docs/build/commissioning-journal.md#entry-003--legacy-workstation-migration-checkpoint-2026-12-12).
 
 ## Local cloud engineering
 

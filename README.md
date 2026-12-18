@@ -61,7 +61,7 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 
 ## Local cloud engineering
 
-[Floci operational baseline](docs/operations/floci.md) — AWS, Azure, GCP and OCI storage lifecycle, persistence, restricted laptop access and reboot recovery verified. See the [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) for engineering evidence.
+[Floci operational baseline](docs/operations/floci.md) — AWS, Azure, GCP and OCI storage lifecycle, persistence, restricted laptop access and reboot recovery verified. See [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) for cloud implementation and commissioning records; [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/cloud/LAB-CURRICULUM.md) owns the four-cloud curriculum, procedures, validation and sanitized lab evidence.
 
 ## Project records
 
@@ -97,4 +97,4 @@ Windows endpoint counterpart: [DARKSTAR-LT-01](https://github.com/scott-renny/da
 
 ## Planned local AI evaluation
 
-The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses MAIN-01 for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Benchmark the current hardware and optional local Ollama runtime; no dedicated GPU purchase, deployment, real telemetry processing or continuous server duty is claimed. BISHOP is in owner-led development with no repository or deployed interface; the whole-environment AI SOC hosting decision is still open. MAIN-01 is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.
+The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses MAIN-01 for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Benchmark the current hardware and optional local Ollama runtime; no dedicated GPU purchase, deployment, real telemetry processing or continuous server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. MAIN-01 is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.

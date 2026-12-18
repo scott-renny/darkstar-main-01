@@ -32,4 +32,4 @@ All four storage APIs passed creation, upload, retrieval/content comparison, con
 
 Manual LUKS unlock is required after reboot. Independent backup and restore remain pending the disaster recovery plan. NetBird migration requires retesting. Advanced cloud services and production IAM behavior are not validated.
 
-[Cloud engineering case study](https://github.com/scott-renny/darkstar-clouds/blob/main/multi-cloud/floci/README.md).
+[Cloud engineering commissioning case study](https://github.com/scott-renny/darkstar-clouds/blob/main/multi-cloud/floci/README.md) · [Four-cloud curriculum](https://github.com/scott-renny/darkstar-labs/blob/main/docs/cloud/LAB-CURRICULUM.md) · [CLD-01 procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/cloud/labs/CLD-01/README.md). Lab definitions and sanitized lab evidence are maintained in DARKSTAR-LABS; the MAIN-01 record remains the operational baseline.

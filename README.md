@@ -94,3 +94,7 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 This repository is public. Do not add passwords, recovery keys, serial numbers, order numbers, public IPs, private network details, unredacted host configuration, or unsanitized screenshots. See [SECURITY.md](SECURITY.md).
 
 Windows endpoint counterpart: [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) — Windows administration and shared cloud learning.
+
+## Planned local AI evaluation
+
+The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses MAIN-01 for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Benchmark the current hardware and optional local Ollama runtime; no dedicated GPU purchase, deployment, real telemetry processing or continuous server duty is claimed. Independent recovery remains dependent on DRP.

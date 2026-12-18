@@ -12,6 +12,6 @@ Operational Linux Mint Cinnamon engineering workstation, not a permanent househo
 | Access | Scoped OpenSSH over Tailscale; NetBird migration planned |
 | Recovery | Same-disk Timeshift snapshots; independent recovery pending DRP |
 
-LT-01 is the authorized remote client. Atlas v1 remains the legacy server. HOST-01 is planned for household services, AUTO-01 for dedicated automation if needed, and ARES for isolated cybersecurity exercises after training. BISHOP is a separate AI workstream; no deployed integration claimed here.
+LT-01 is the authorized remote client. Atlas v1 remains the legacy server. HOST-01 is planned for consolidated shared homelab services and centralized SOC/security, AUTO-01 for dedicated orchestration (repository foundation established, deployment pending), and ARES for isolated cybersecurity exercises after training. BISHOP is a separate AI workstream; no deployed integration claimed here.
 
 [Floci operations](../operations/floci.md) · [Hardening](../configuration/hardening.md) · [Validation](../testing/test-plan.md). Keep private addressing and credentials outside this public repository.

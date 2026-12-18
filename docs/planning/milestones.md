@@ -40,7 +40,7 @@
 - [x] Verify GitHub SSH and CLI authentication and clone a repository from the workstation.
 - [x] Verify Nextcloud sync and non-root Wireshark capture.
 - [ ] Validate DBeaver and Remmina workflows.
-- [x] Install Docker and commission Floci; household hosting remains planned for HOST-01.
+- [x] Install Docker and commission Floci; shared homelab hosting and centralized SOC/security remain planned for HOST-01.
 
 ## 4. Recovery and system protection
 

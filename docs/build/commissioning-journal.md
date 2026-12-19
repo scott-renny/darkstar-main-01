@@ -275,3 +275,30 @@ The local service journal confirms agent startup. Manager-side FIM timestamps an
 ## Entry 008 — Atlas v1 remote administration (2026-12-19)
 
 Used MAIN-01's existing SSH client and authorized private-overlay access to commission Atlas USB Gigabit Ethernet. SSH stayed available through the controlled Ethernet-to-Wi-Fi fallback and timed Ethernet restoration. Atlas storage and Suricata recovery were separately validated on the server; [owning Atlas evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md) records the results. No MAIN-01 configuration changes or new workstation acceptance tests were implied.
+
+## Entry 009 — Engineering toolkit and final commissioning health checkpoint (2026-12-19)
+
+The owner completed the scoped engineering-tool commissioning on the existing Linux Mint workstation. No new production services or lab completion are implied.
+
+| Tool / check | Recorded evidence |
+|---|---|
+| GitHub SSH | Bitwarden's locked vault initially refused identity enumeration; unlocking it restored the intended workstation-specific key and private repository access. No private key was copied or access policy weakened. |
+| Terraform | 1.17.3, signed HashiCorp APT package; version and package integrity check passed. Learning use only; no provider apply or live cloud spend. |
+| Ansible | ansible-core 2.21.7, isolated pipx environment, Python 3.12.3; local ping returned pong without changes. |
+| PowerShell | 7.7.1, signed Microsoft Ubuntu-compatible APT package; version, package integrity and runtime checks passed. |
+| Ollama | 0.40.24, SHA-256 verified release archive; dedicated non-login service user, GPU access, active and enabled, API bound to loopback only. |
+| Local inference | Qwen3:4b (2.5 GB downloaded; 3.2 GB runtime, 4096 context, 100% GPU in ollama ps); synthetic least-privilege prompt answered. RTX 3050 6 GB observed at 44°C and 3730/6144 MiB total usage during the test. No real SOC data used. |
+| Hybrid inference | Cloud capability enabled per owner direction; device sign-in linked successfully. gpt-oss:20b-cloud returned HTTP 402; cloud inference is not validated and no subscription or spending is approved. |
+| Conftest | 0.71.1 with OPA 1.21.1; SHA-256 matched on both systems, upstream GitHub artifact provenance verified on LT-01 against the release tag and workflow, then the same digest checked on MAIN-01. Temporary synthetic policy accepted explicitly unprivileged JSON and rejected privileged or missing configuration. No production enforcement or container deployment. |
+
+Warnings during the isolated Ansible test were non-blocking (deprecated DSA support and interpreter discovery); no legacy key or configuration change was required. Conftest is a reusable policy-as-code prerequisite, not a completed compliance audit. Keep Terraform as the approved learning exception, with OpenTofu preferred for future production use.
+
+### Final health snapshot
+
+- APT dependency check and dpkg audit clear; no pending upgrades reported; intentional Wazuh agent hold for manager-version coordination.
+- Zero failed systemd units; SSH, Tailscale, Docker, Wazuh, auditd and Ollama active.
+- Four Floci provider containers healthy and UI running for 14 hours; existing ports remain loopback-bound. Ollama API remains on loopback only.
+- Root filesystem: 912 GiB size, 112 GiB used, 754 GiB available, 13% utilization. No reboot requirement reported.
+- Earlier controlled full reboot (Entry 007) passed before the newer tools were installed. Ollama enabled at boot, but its own post-install reboot behavior has not separately been exercised.
+
+**Disposition:** Scoped engineering commissioning passed. Begin a distinct risk-based hardening phase after preserving evidence; the initial CIS scan remains a pre-hardening baseline, not proof of compliance. Auditd rules and ingestion, SSH/firewall review, extended hardware/stability and sleep/resume tests, independent recovery and formal acceptance remain open. The staged dual-GPU plan retains the RTX 3050 6 GB as secondary when the RTX 3060 12 GB becomes primary; validate physical fit, motherboard lanes, power, cooling and model placement before changing hardware. VRAM totals are not interchangeable unified memory. Do not expose the Ollama API or route sensitive telemetry to cloud models without separate review. BISHOP remains owner-led; no AI SOC or deployed BISHOP integration established by this checkpoint.

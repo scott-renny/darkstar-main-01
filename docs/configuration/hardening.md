@@ -18,7 +18,7 @@ December 19 controlled reboot follow-up: Secure Boot remained enabled, Wazuh and
 
 ## Risk-based hardening lab support (December 19)
 
-The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Steps 1–5 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) were observed and reviewed on December 19; the next read-only platform and package discovery is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Steps 1–6 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) were observed and reviewed on December 19; the next read-only manager-side discovery on Atlas v1 is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
 
 ## Post-commissioning observation — December 19
 
@@ -31,3 +31,5 @@ The compatibility firewall rule inventory and interface/forwarding state were ob
 The subsequent native base-hook and workload/overlay status observation was consistent with the prior inventory and intended local scope. No new public sharing was reported. Current admin-policy validation and active authorized/denied path tests are distinct outstanding checks. No system or network change was made.
 
 The subsequent audit subsystem and Wazuh agent status review captured the existing configuration and service health for risk-based detection engineering. Coverage and log-collection limitations are tracked in existing private governance findings, with no changes to service configuration or formal control acceptance.
+
+Platform and patch-readiness discovery recorded AppArmor's mixed profile state, selected security package and PATH inventory, package-database integrity, intentional agent hold, timer scheduling and synchronized clock. No pending reboot marker was reported. Cached package metadata and timer activation are not patch-compliance evidence; verify Linux Mint's actual configured update mechanism separately. Scoped workloads must be reviewed before changing confinement. No installation, upgrade, profile change, hold change or formal assurance claim.

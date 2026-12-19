@@ -1,7 +1,7 @@
 # Milestones
 
 **System:** DARKSTAR-MAIN-01  
-**Status:** Installed desktop; commissioning and acceptance in progress.  
+**Status:** Installed desktop; scoped engineering commissioning passed; final acceptance and hardening open.  
 **Evidence baseline:** User-confirmed work through 2026-12-19. See the [December 5–6 commissioning follow-up](../build/commissioning-journal.md#entry-002--security-configuration-and-validation).
 
 ## 1. Hardware, firmware, and first POST
@@ -35,6 +35,12 @@
 - [x] Install Tailscale and enable its service; upgraded to 1.106.6 on December 18.
 - [x] Authenticate Tailscale and apply the interim access policy.
 - [x] Record AWS, Azure, and Google Cloud CLI installations.
+- [x] Install Terraform, isolated Ansible, PowerShell and Conftest; validate versions, local Ansible ping and synthetic policy checks.
+- [x] Commission loopback-only Ollama and validate synthetic local GPU inference.
+- [x] Link Ollama cloud device; record cloud inference blocked by payment requirement.
+- [x] Pass final package, storage, service and local workload health checks.
+- [ ] Validate Ollama post-install reboot startup; cloud inference remains optional and unvalidated.
+- [ ] Validate staged dual-GPU hardware and placement when upgraded (3060 primary, 3050 secondary).
 - [ ] Complete Claude authentication/MCP permissions and cloud sign-in/functional checks.
 - [x] Boot disposable live VM and verify networking.
 - [x] Verify GitHub SSH and CLI authentication and clone a repository from the workstation.

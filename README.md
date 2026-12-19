@@ -13,11 +13,11 @@
 
 </div>
 
-This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Final commissioning and acceptance remain in progress.
+This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Scoped engineering commissioning passed December 19; formal acceptance and risk-based hardening remain open.
 
 ## Current baseline
 
-**Last user-confirmed commissioning work:** 2026-12-19. [December 18–19 checkpoint](docs/build/commissioning-journal.md#entry-006--maintenance-ssh-resilience-and-soc-onboarding-2026-12-1819): updates, SSH readiness recovery, Wazuh telemetry and initial assessment; [controlled reboot checkpoint](docs/build/commissioning-journal.md#entry-007--controlled-reboot-and-endpoint-telemetry-acceptance-2026-12-19) passed; hardening and remaining acceptance open.
+**Last user-confirmed commissioning work:** 2026-12-19. [December 18–19 checkpoint](docs/build/commissioning-journal.md#entry-006--maintenance-ssh-resilience-and-soc-onboarding-2026-12-1819): updates, SSH readiness recovery, Wazuh telemetry and initial assessment; [controlled reboot checkpoint](docs/build/commissioning-journal.md#entry-007--controlled-reboot-and-endpoint-telemetry-acceptance-2026-12-19) passed; [engineering toolkit and final health checkpoint](docs/build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19) passed; hardening and remaining acceptance open.
 
 | Area | Recorded state |
 |---|---|
@@ -26,7 +26,7 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 | Memory | 32 GB DDR5 (2 × 16 GB) |
 | System storage | Samsung 9100 PRO 1 TB NVMe |
 | Initial GPU | MSI RTX 3050 Ventus 2X 6G OC |
-| Future GPU | MSI RTX 3060 Ventus 2X 12G OC V1 staged as a future primary GPU |
+| Future GPU | MSI RTX 3060 Ventus 2X 12G OC V1 staged as future primary; RTX 3050 6 GB planned as secondary (not yet installed as dual GPUs) |
 | Operating system | Linux Mint 22.3 Cinnamon |
 | Disk security | Full-disk LUKS encryption with LVM |
 | Secure Boot | Enabled; Canonical Master CA and local NVIDIA module-signing key enrolled |
@@ -46,6 +46,8 @@ The user-confirmed baseline includes BIOS protections, the recommended NVIDIA dr
 | Local cloud learning | Floci storage lifecycle and restricted remote access verified |
 | Remote administration | Tailscale and scoped SSH verified after service restart and controlled full reboot; NetBird migration planned |
 | Endpoint monitoring | Wazuh active with manager-side FIM and security alerts verified; auditd installed; formal assessment and audit-log integration pending |
+| Engineering toolkit | Terraform 1.17.3, ansible-core 2.21.7, PowerShell 7.7.1 and Conftest 0.71.1 installed and scoped checks passed |
+| Local AI | Ollama 0.40.24 active, loopback only; Qwen3 4B local GPU inference passed; cloud sign-in linked, cloud inference blocked by HTTP 402 |
 | Independent recovery | DRP design direction documented; storage, approved implementation and restore pending |
 | Streaming and final acceptance | Open |
 
@@ -101,6 +103,6 @@ This repository is public. Do not add passwords, recovery keys, serial numbers, 
 
 Windows endpoint counterpart: [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) — Windows administration and shared cloud learning.
 
-## Planned local AI evaluation
+## Local AI evaluation and planned integration
 
-The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses MAIN-01 for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Benchmark the current hardware and optional local Ollama runtime; no dedicated GPU purchase, deployment, real telemetry processing or continuous server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. MAIN-01 is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.
+The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses MAIN-01 for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Ollama 0.40.24 is installed on the current hardware using a dedicated service account and loopback-only API; Qwen3:4b answered a synthetic prompt with 100% GPU allocation (4096 context). Hybrid capability is enabled but the cloud test returned HTTP 402; no paid access or real telemetry processing is approved. No dedicated AI SOC deployment or continuous SOC server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. MAIN-01 is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.

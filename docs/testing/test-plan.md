@@ -21,5 +21,9 @@
 | Recovery | Timeshift snapshot created; private DRP design direction documented; independent backup/restore and approval pending |
 | Peripherals | Core desktop peripherals reported working; gamepad unresolved |
 | Live cloud, streaming | Not validated |
+| Engineering tooling | Terraform, PowerShell integrity/version checks; local Ansible ping and Conftest positive/negative synthetic policy tests passed; GitHub intended SSH identity revalidated |
+| Local AI | Ollama active/enabled and loopback-only; Qwen3:4b synthetic inference 100% GPU; cloud sign-in linked, cloud inference HTTP 402; no real data or AI SOC |
+| Final service/package health | Dec 19: six core services active, zero failed units, all four Floci providers healthy and UI running, no reported upgrades or reboot requirement; root 754 GiB available; Wazuh hold intentional |
+| Staged dual GPUs | Planned only: RTX 3060 primary and RTX 3050 secondary; hardware and inference placement validation pending |
 
-Final acceptance remains open. See [commissioning journal](../build/commissioning-journal.md) and [Floci operations](../operations/floci.md).
+Scoped engineering commissioning passed; final system acceptance remains open. See [commissioning journal](../build/commissioning-journal.md) and [Floci operations](../operations/floci.md).

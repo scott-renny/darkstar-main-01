@@ -209,3 +209,44 @@ Short CPU, memory and GPU tests passed; see [benchmark evidence](../testing/benc
 Nextcloud certificate trust was corrected using the verified internal CA rather than bypassing TLS. Upload then failed closed because the antivirus socket bind pointed to an obsolete inode. Restarting the application container restored sync; permanent directory-bind correction remains unverified. Core peripherals were moved; Bluetooth gamepad bonding/connectivity remains unresolved. Overnight black-screen cause remains unconfirmed; extended uptime testing open.
 
 [Floci operations](../operations/floci.md) records Docker installation, digest-pinned four-provider stack, restricted SSH forwarding, transient authentication failure, persistence and reboot tests, and cleanup. Independent recovery is deferred by owner until DRP decisions. See [current acceptance](../testing/test-plan.md).
+
+## Entry 006 — Maintenance, SSH resilience and SOC onboarding (2026-12-18/19)
+
+**Scope:** Operational commissioning of the Linux Mint engineering workstation. This retrospective record is based on owner-supplied terminal results, not an independent live audit. Prior December 13 test results remain valid at their recorded scope.
+
+### Package maintenance and remote access
+
+- The package update pass completed, package dependency and dpkg integrity checks passed, and Tailscale was upgraded to 1.106.6. The existing Wazuh version hold is intentional (manager compatibility).
+- After the Tailscale upgrade, OpenSSH failed to bind its configured overlay address while the interface was not yet ready. Local console diagnosis showed the service failed with a bind error rather than an SSH credential failure. Starting SSH after interface readiness restored access.
+- A separate systemd SSH drop-in now waits for the configured overlay address before starting the daemon, with a bounded 60-second check. Existing service dependency and restricted binding were retained; no broader listener was introduced.
+- Systemd configuration verification, SSH syntax validation and an SSH service restart passed. A deliberate Tailscale service restart then exercised the original failure path: the readiness check waited about two seconds and succeeded; SSH and Tailscale were active, the listener remained restricted to the overlay, and the authorized laptop successfully authenticated remotely. No failed units were reported. **Full reboot with the new drop-in remains pending.**
+
+### Endpoint monitoring and triage
+
+- A Wazuh agent matching the current Atlas v1 manager (4.14.11) was installed using the signed vendor repository after signing-key fingerprint verification. The package is held against uncoordinated upgrades. Manual enrollment used a newly issued identity/key without opening the disabled enrollment listener; automatic enrollment was disabled, and private-overlay transport was verified.
+- The agent connected, but the manager initially displayed undefined status, missing OS/group metadata and database errors. After evidence review, a controlled manager restart resolved the registration issue without manual database edits. Manager, indexer and dashboard reported active; both workstation and laptop agents reported active. The agent database and default group were present.
+- The MAIN-01 agent was enabled at boot and restarted. Locally, file integrity scanning, configuration assessment and system inventory completed; manager-side FIM start/end times and 207 alerts after the restart cutoff were observed, including SSH/PAM and sudo events. This verifies scoped telemetry delivery, not coverage of every source or vulnerability detection.
+- Repeated rootcheck warnings were investigated: OpenRGB was running from a user-owned FUSE AppImage mount; the user could stat the mount while root received permission denied. That observation supports a likely false positive for this specific mount anomaly, not proof of a compromise-free host. Detection remains enabled and no broad exclusion was applied.
+- The distro-independent CIS assessment ran and established a pre-hardening baseline. Detailed check results, applicability decisions and remediation priorities belong in private GRC records. The scan is not a certification or compliance determination.
+- Auditd was installed, enabled and active; the kernel audit status showed no lost records or backlog at the check. No custom audit rules or Wazuh audit-log collection were present. Targeted configuration and validation are reserved for the post-commissioning hardening phase.
+
+### End-of-session baseline
+
+| Check | Observed result |
+|---|---|
+| OS / kernel | Linux Mint 22.3 Cinnamon, 7.0.0-44-generic |
+| Package integrity / remaining upgrades | apt check and dpkg audit passed; no upgrades reported; intentional Wazuh hold |
+| Services | SSH, Tailscale, Docker, Wazuh and auditd active; zero failed units |
+| Storage / memory | 762 GiB available on root; 26 GiB available memory |
+| Graphics | RTX 3050 6 GB; NVIDIA 595.112.07; idle point-in-time temperature 24°C |
+| Boot / encryption | Secure Boot enabled; existing LUKS/LVM layout observed |
+| Connectivity | LT-01 SSH after Tailscale restart passed; Wazuh private-overlay telemetry received |
+| Reboot | No package-triggered reboot requirement reported; controlled reboot acceptance still pending |
+
+Development inventory: Git, GitHub CLI, VS Code, Python 3, AWS/Azure/Google Cloud CLIs, Docker and virsh detected. Bitwarden, Flatseal, OBS Studio and Mission Center listed as Flatpaks. PowerShell, Terraform, Ansible and Ollama were not installed on MAIN-01 at the inventory check; none is an unconditional commissioning requirement. Docker's non-elevated socket permission denial was consistent with the existing sudo-managed model; no permission expansion made. Previous Floci and KVM test evidence is retained rather than repeated.
+
+### Acceptance boundary and next steps
+
+Finish a controlled full reboot with console unlock available, validate restricted SSH from LT-01, Wazuh agent/manager receipt, service startup, and relevant workload health. Extended uptime, sleep/resume, combined-load and hardware acceptance remain open; independent backup/restore awaits the DRP. The owner directed that full risk-based hardening of all systems follows commissioning, with benchmark applicability reviewed for a daily workstation; no blanket changes were applied. No production centralized SOC, automation or AI SOC is being moved to MAIN-01; Atlas v1 remains the interim manager and HOST-01 is the intended consolidated hosting/security system. No complete acceptance, off-site validation or formal control effectiveness is claimed.
+
+Related: [acceptance matrix](../testing/test-plan.md), [Wazuh runbook](../operations/wazuh-agent-health.md), [security baseline](../configuration/hardening.md) and [maintenance log](../operations/maintenance.md). Public evidence excludes connection addresses, keys, enrollment identifiers and raw logs.

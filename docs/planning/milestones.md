@@ -2,7 +2,7 @@
 
 **System:** DARKSTAR-MAIN-01  
 **Status:** Installed desktop; commissioning and acceptance in progress.  
-**Evidence baseline:** User-confirmed work through 2026-12-13. See the [December 5–6 commissioning follow-up](../build/commissioning-journal.md#entry-002--security-configuration-and-validation).
+**Evidence baseline:** User-confirmed work through 2026-12-19. See the [December 5–6 commissioning follow-up](../build/commissioning-journal.md#entry-002--security-configuration-and-validation).
 
 ## 1. Hardware, firmware, and first POST
 
@@ -32,7 +32,7 @@
 - [x] Install core desktop tools, including ChatGPT Desktop, Slack, VS Code, Git, VLC, Discord, and OBS Studio.
 - [x] Install or verify recorded cloud/engineering tools, including GitHub CLI, AWS CLI 2.43.3, Azure CLI 2.94.0, and Claude Desktop/Code.
 - [x] Install Virtual Machine Manager and verify QEMU/KVM connection after correcting group membership.
-- [x] Install Tailscale 1.106.4 and enable its service.
+- [x] Install Tailscale and enable its service; upgraded to 1.106.6 on December 18.
 - [x] Authenticate Tailscale and apply the interim access policy.
 - [x] Record AWS, Azure, and Google Cloud CLI installations.
 - [ ] Complete Claude authentication/MCP permissions and cloud sign-in/functional checks.
@@ -49,7 +49,11 @@
 - [ ] Test restore under DRP.
 - [x] Boot recovery media before and after Secure Boot dbx update.
 - [ ] Configure and test an independent backup target.
-- [ ] Review firewall policy and complete security hardening.
+- [x] Complete Wazuh agent installation, manual enrollment, private-overlay telemetry and manager-side FIM verification.
+- [x] Install and enable auditd; record initial configuration assessment.
+- [x] Validate SSH readiness repair through a Tailscale restart and successful laptop login.
+- [ ] Perform full controlled reboot after SSH and Wazuh changes; verify core services and telemetry.
+- [ ] Review firewall policy, assess benchmark applicability, configure auditd collection and complete risk-based hardening after commissioning.
 - [ ] Complete thermal, memory, and broader system acceptance tests.
 
 ## 5. Displays and desktop

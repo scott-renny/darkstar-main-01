@@ -8,6 +8,8 @@ All notable changes to the DARKSTAR-MAIN-01 build and commissioning record are d
 ## [Unreleased]
 
 ### Added
+- December 18–19 maintenance, SSH readiness incident/recovery, Wazuh onboarding and alert triage, pre-hardening assessment, auditd installation, current inventory and acceptance limits.
+- Updated monitoring and update runbooks with the scoped recovery evidence; full reboot and formal hardening remain pending.
 - December 13 repository audit: corrected hardware, architecture, cost, security and acceptance baselines; recorded benchmarks, firmware, VM, sync and Floci evidence.
 - Added Floci operational record and December 13 commissioning checkpoint.
 

@@ -36,3 +36,7 @@ Apply Linux Mint, Ubuntu-base, kernel, Flatpak, firmware, and approved third-par
 
 - [Linux Mint documentation](https://linuxmint.com/documentation.php)
 - [Ubuntu security notices](https://ubuntu.com/security/notices)
+
+## December 19 observed recovery
+
+A Tailscale package update exposed an SSH bind race when the configured overlay address was not ready. The SSH service now has a bounded overlay-address readiness check. After a deliberate Tailscale restart, the check completed and restricted SSH recovered; authorized LT-01 login passed. A full reboot and rollback remain untested. Before future network or remote-access changes, retain console access, confirm the intended listener and rerun the scoped remote connection and denied-path tests. See the [commissioning journal](../build/commissioning-journal.md).

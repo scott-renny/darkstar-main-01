@@ -9,7 +9,8 @@ Operational Linux Mint Cinnamon engineering workstation, not a permanent househo
 | Desktop | Two 1080p displays, Cinnamon, NVIDIA driver |
 | Engineering | Git, VS Code, Python, AWS/Azure/GCP CLI, local KVM |
 | Local cloud | Docker Engine/Compose, four Floci emulators and UI |
-| Access | Scoped OpenSSH over Tailscale; NetBird migration planned |
+| Access | Scoped OpenSSH over Tailscale; overlay readiness guard verified on service restart; reboot acceptance and NetBird migration planned |
+| Endpoint security telemetry | Wazuh Linux agent reporting to interim Atlas v1 manager via private overlay; auditd active, integration/rules pending hardening |
 | Recovery | Same-disk Timeshift snapshots; independent recovery pending DRP |
 
 LT-01 is the authorized remote client. Atlas v1 remains the legacy server. [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is planned for consolidated shared homelab services and centralized SOC/security (Ubuntu Server 26.04.1 LTS bare metal); [AUTO-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is planned for dedicated orchestration (Debian 13 Stable bare metal, Kestra Core OSS selected, repository foundation established and runtime deployment pending); ARES remains deferred until training and Network+ are complete. Lab definitions, procedures and sanitized evidence are maintained in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md); this repository retains endpoint implementation and operational records. BISHOP is a separate AI workstream; no deployed integration claimed here.

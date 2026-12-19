@@ -75,3 +75,7 @@ See [hardware assembly and first POST](../build/build-day.md) and [desktop/displ
 ## December 13 follow-up
 
 The initial deployment observations above are historical. [Current acceptance](../testing/test-plan.md) records successful disposable live VM, Wireshark, Nextcloud, recovery USB/dbx and short-load tests. [Floci](../operations/floci.md) is now operational on Docker Engine/Compose. Independent recovery remains open.
+
+## December 18–19 follow-up
+
+The latest inventory confirmed the existing Linux Mint 22.3 baseline, kernel 7.0.0-44-generic, NVIDIA 595.112.07, Secure Boot, LUKS/LVM layout, no reported pending upgrades or failed units, and active core services. Tailscale was updated to 1.106.6; Wazuh and auditd were added. SSH readiness recovery passed a deliberate Tailscale restart, but a full reboot remains open. Git, gh, code, Python 3, AWS/Azure/GCP CLI, Docker and virsh were detected; the recorded Flatpaks are Bitwarden, Flatseal, OBS Studio and Mission Center. Additional tools are only installed when a defined lab or workload requires them. See [the commissioning journal](../build/commissioning-journal.md) for evidence and limits.

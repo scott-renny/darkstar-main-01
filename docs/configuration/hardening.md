@@ -12,4 +12,4 @@
 | Isolation | Default KVM NAT is not an isolated adversary lab |
 | Identity | Bitwarden agent and GitHub authentication tested; shared vault keys not hardware-bound |
 
-NetBird migration planned. Wazuh enrollment and broader live GRC assurance remain unverified. Keep secrets and private addressing outside public Git. [Floci access details](../operations/floci.md).
+NetBird migration planned. Wazuh enrollment, manager-side FIM and scoped event receipt verified December 19. The distro-independent CIS scan established a baseline for private GRC review. Auditd is active; custom audit rules and Wazuh audit ingestion are deferred. Complete risk-based hardening only after commissioning; tailor controls to the workstation role, document exceptions and retest. Broader formal assurance remains unverified. Keep secrets and private addressing outside public Git. [Floci access details](../operations/floci.md).

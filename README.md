@@ -17,7 +17,7 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 
 ## Current baseline
 
-**Last user-confirmed commissioning work:** 2026-12-13.
+**Last user-confirmed commissioning work:** 2026-12-19. [December 18–19 checkpoint](docs/build/commissioning-journal.md#entry-006--maintenance-ssh-resilience-and-soc-onboarding-2026-12-1819): updates, SSH readiness recovery, Wazuh telemetry and initial assessment; full reboot and hardening remain open.
 
 | Area | Recorded state |
 |---|---|
@@ -31,7 +31,8 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 | Disk security | Full-disk LUKS encryption with LVM |
 | Secure Boot | Enabled; Canonical Master CA and local NVIDIA module-signing key enrolled |
 | Firmware | MSI BIOS/UEFI 2.A40, dated 2025-06-19 |
-| Kernel | 7.0.0-44-generic in the follow-up; 6.14.0-37-generic at installation |
+| Kernel | 7.0.0-44-generic (reconfirmed December 19); 6.14.0-37-generic at installation |
+| NVIDIA driver | 595.112.07 (December 19) |
 | Displays | Two 1920×1080 displays at 60 Hz; login-screen order fix was reboot-tested |
 
 The user-confirmed baseline includes BIOS protections, the recommended NVIDIA driver, cleared software updates, a verified QEMU/KVM connection, a first Timeshift snapshot, and desktop customization. The snapshot is not an independent backup, a disposable live VM boot and network test passed, and short CPU, memory and GPU load tests passed; extended uptime remains open.
@@ -43,7 +44,8 @@ The user-confirmed baseline includes BIOS protections, the recommended NVIDIA dr
 | Daily desktop and development | Operational, scoped validation |
 | Local virtualization | Live guest boot and networking verified |
 | Local cloud learning | Floci storage lifecycle and restricted remote access verified |
-| Remote administration | Tailscale and scoped SSH verified; NetBird migration planned |
+| Remote administration | Tailscale and scoped SSH verified, including service restart recovery; full reboot pending; NetBird migration planned |
+| Endpoint monitoring | Wazuh active with manager-side FIM and security alerts verified; auditd installed; formal assessment and audit-log integration pending |
 | Independent recovery | DRP design direction documented; storage, approved implementation and restore pending |
 | Streaming and final acceptance | Open |
 
@@ -52,6 +54,10 @@ The user-confirmed baseline includes BIOS protections, the recommended NVIDIA dr
 ChatGPT Desktop, Slack, VS Code, Git, VLC, Discord, OBS Studio, Flameshot, LibreOffice, GitHub CLI, AWS CLI, Azure CLI, Tailscale, Virtual Machine Manager/QEMU/KVM, Claude Desktop, Claude Code, OpenRGB, Timeshift, Nmap, and Zenmap are recorded as installed or verified. See the detailed deployment record for versions and limits.
 
 Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during the December 5–6 session. Tailscale was authenticated, and scoped SSH access and denial checks were recorded. GitHub SSH and CLI sign-in and a repository clone were verified. Claude permissions and cloud sign-ins or functional checks remain open. DBeaver, Remmina, and Nextcloud Desktop with Nemo integration were recorded installed, with Nextcloud connectivity and synchronization tested after correcting certificate trust and a stale antivirus socket bind. Docker Engine and Compose are installed for the commissioned four-provider Floci lab; shared homelab services and centralized SOC/security remain designated for HOST-01.
+
+## December 19 operational checkpoint
+
+Package integrity passed, no upgrades or failed units were reported, and Secure Boot was enabled. The SSH readiness fix was validated through a Tailscale service restart; Wazuh joined the existing Atlas manager and delivered telemetry. Auditd is active without custom rules or Wazuh collection. Full reboot validation, independent recovery, extended stability and formal risk-based hardening remain open. See the [commissioning journal](docs/build/commissioning-journal.md).
 
 ## Scope and next work
 

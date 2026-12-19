@@ -18,4 +18,8 @@ December 19 controlled reboot follow-up: Secure Boot remained enabled, Wazuh and
 
 ## Risk-based hardening lab support (December 19)
 
-The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Step 1 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) was observed and reviewed on December 19; the next read-only policy review is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+
+## Post-commissioning observation — December 19
+
+The owner returned the initial status capture; intended host and recorded platform matched, Secure Boot enabled, zero failed units, six core services active/enabled, five authorized containers running (four provider health checks healthy), security service state and scoped listener inventory recorded. No configuration change or new service deployment. This verifies the initial observation only; effective network policy, detection coverage and formal acceptance remain open. See the linked DARKSTAR-LABS procedure and private governance evidence.

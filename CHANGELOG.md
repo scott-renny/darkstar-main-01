@@ -8,6 +8,7 @@ All notable changes to the DARKSTAR-MAIN-01 build and commissioning record are d
 ## [Unreleased]
 
 ### Added
+- December 19 scoped engineering-tool commissioning: Terraform, isolated Ansible, PowerShell, attested Conftest, loopback Ollama and local GPU inference; final package/service health passed. Cloud inference remains blocked by HTTP 402, and dual-GPU upgrade/hardening/recovery remain planned.
 - December 19 controlled reboot checkpoint: restricted SSH recovery, core services, five Floci containers, Secure Boot, manager-side FIM and 32 post-reboot alerts validated.
 - December 18–19 maintenance, SSH readiness incident/recovery, Wazuh onboarding and alert triage, pre-hardening assessment, auditd installation, current inventory and acceptance limits.
 - Updated monitoring and update runbooks with the scoped recovery evidence; controlled full reboot passed, formal hardening remains pending.

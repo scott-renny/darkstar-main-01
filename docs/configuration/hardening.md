@@ -18,7 +18,7 @@ December 19 controlled reboot follow-up: Secure Boot remained enabled, Wazuh and
 
 ## Risk-based hardening lab support (December 19)
 
-The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Steps 1–3 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) were observed and reviewed on December 19; the next read-only native hook and workload/overlay scope inventory is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Steps 1–4 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) were observed and reviewed on December 19; the next read-only audit and agent discovery is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
 
 ## Post-commissioning observation — December 19
 
@@ -27,3 +27,5 @@ The owner returned the initial status capture; intended host and recorded platfo
 The subsequent read-only SSH policy inspection was consistent with intended restricted administration and scoped local forwarding for the inspected connection context. No access-policy change, fresh denial test or new recovery acceptance took place. More detailed configuration analysis is retained privately; effective firewall and workload access validation remain outstanding.
 
 The compatibility firewall rule inventory and interface/forwarding state were observed on December 19. Host and workload-managed filtering layers were reviewed; the observed bindings and ingress restrictions were consistent with the scoped workstation design. Full native-hook, overlay-policy and active reachability validation remain separate. Exact rule matrix and observations are retained privately; no changes were made.
+
+The subsequent native base-hook and workload/overlay status observation was consistent with the prior inventory and intended local scope. No new public sharing was reported. Current admin-policy validation and active authorized/denied path tests are distinct outstanding checks. No system or network change was made.

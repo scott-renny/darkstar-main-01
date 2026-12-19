@@ -10,6 +10,6 @@
 | SSD | Samsung 9100 PRO 1 TB NVMe | Installed |
 | GPU | MSI RTX 3050 Ventus 2X 6G OC | Installed |
 | PSU | Corsair RM850e (2025) | Installed |
-| Future GPU | RTX 3060 12 GB | Staged; not installed |
+| Future GPU | RTX 3060 12 GB primary; retain RTX 3050 6 GB as secondary | Planned dual-GPU configuration; physical fit, slot/lane allocation, cooling, power and workload placement to be verified |
 
 UPS, extra displays and storage expansion are not confirmed installed. Earlier 9900X/64 GB/2 TB/5060 Ti plans are superseded. See [budget](budget.md) for partial historical prices.

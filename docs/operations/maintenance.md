@@ -3,7 +3,8 @@
 | Date | Change or maintenance | Reason | Verification | Rollback notes |
 |---|---|---|---|---|
 | 2026-12-13 | Firmware, hardware checks and Floci | Commissioning | [Acceptance](../testing/test-plan.md) | Independent restore pending |
-| 2026-12-18/19 | Package updates, SSH readiness guard, Wazuh onboarding and auditd | Commissioning / remote-access resilience and telemetry | Package checks, service restart, authorized SSH, FIM and manager alerts passed; [journal](../build/commissioning-journal.md) | Full reboot and rollback untested; preserve console access and known-good configuration |
+| 2026-12-18/19 | Package updates, SSH readiness guard, Wazuh onboarding and auditd | Commissioning / remote-access resilience and telemetry | Package checks, service restart, authorized SSH, FIM and manager alerts passed; [journal](../build/commissioning-journal.md) | Controlled reboot passed; rollback untested; preserve console access and known-good configuration |
+| 2026-12-19 | Controlled full reboot | Validate change recovery | SSH, core services, Floci startup, Secure Boot, zero failed units, manager FIM and alerts passed | No rollback required during test; independent restore untested |
 
 ## Routine schedule
 

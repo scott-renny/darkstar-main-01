@@ -9,7 +9,7 @@ Operational Linux Mint Cinnamon engineering workstation, not a permanent househo
 | Desktop | Two 1080p displays, Cinnamon, NVIDIA driver |
 | Engineering | Git, VS Code, Python, AWS/Azure/GCP CLI, local KVM |
 | Local cloud | Docker Engine/Compose, four Floci emulators and UI |
-| Access | Scoped OpenSSH over Tailscale; overlay readiness guard verified on service restart; reboot acceptance and NetBird migration planned |
+| Access | Scoped OpenSSH over Tailscale; overlay readiness guard verified on service restart and full reboot; NetBird migration planned |
 | Endpoint security telemetry | Wazuh Linux agent reporting to interim Atlas v1 manager via private overlay; auditd active, integration/rules pending hardening |
 | Recovery | Same-disk Timeshift snapshots; independent recovery pending DRP |
 

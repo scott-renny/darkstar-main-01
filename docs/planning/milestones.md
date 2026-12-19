@@ -52,7 +52,7 @@
 - [x] Complete Wazuh agent installation, manual enrollment, private-overlay telemetry and manager-side FIM verification.
 - [x] Install and enable auditd; record initial configuration assessment.
 - [x] Validate SSH readiness repair through a Tailscale restart and successful laptop login.
-- [ ] Perform full controlled reboot after SSH and Wazuh changes; verify core services and telemetry.
+- [x] Perform full controlled reboot after SSH and Wazuh changes; core services, authorized SSH, Floci startup and manager-side FIM/alerts verified.
 - [ ] Review firewall policy, assess benchmark applicability, configure auditd collection and complete risk-based hardening after commissioning.
 - [ ] Complete thermal, memory, and broader system acceptance tests.
 

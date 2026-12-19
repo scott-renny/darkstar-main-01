@@ -250,3 +250,24 @@ Development inventory: Git, GitHub CLI, VS Code, Python 3, AWS/Azure/Google Clou
 Finish a controlled full reboot with console unlock available, validate restricted SSH from LT-01, Wazuh agent/manager receipt, service startup, and relevant workload health. Extended uptime, sleep/resume, combined-load and hardware acceptance remain open; independent backup/restore awaits the DRP. The owner directed that full risk-based hardening of all systems follows commissioning, with benchmark applicability reviewed for a daily workstation; no blanket changes were applied. No production centralized SOC, automation or AI SOC is being moved to MAIN-01; Atlas v1 remains the interim manager and HOST-01 is the intended consolidated hosting/security system. No complete acceptance, off-site validation or formal control effectiveness is claimed.
 
 Related: [acceptance matrix](../testing/test-plan.md), [Wazuh runbook](../operations/wazuh-agent-health.md), [security baseline](../configuration/hardening.md) and [maintenance log](../operations/maintenance.md). Public evidence excludes connection addresses, keys, enrollment identifiers and raw logs.
+
+## Entry 007 — Controlled reboot and endpoint telemetry acceptance (2026-12-19)
+
+The owner completed a controlled full reboot after the SSH readiness and Wazuh changes. Before restart, five Floci containers were running (four provider health checks healthy; UI running), the desktop session was idle, and systemd reported no active jobs. After the encrypted workstation restarted, authorized SSH from LT-01 succeeded without a manual service recovery in the supplied record. The remote uptime was ten minutes.
+
+| Post-reboot check | Result |
+|---|---|
+| SSH and Tailscale | Active and enabled; authorized LT-01 login passed |
+| SSH readiness | Both pre-start validation and bounded interface readiness check exited successfully |
+| Docker | Active and enabled; all five existing Floci containers running; four provider containers healthy |
+| Wazuh Agent | Active and enabled, manager-compatible version 4.14.11 |
+| Auditd | Active and enabled |
+| Failed systemd units | Zero |
+| Secure Boot | Enabled |
+| Atlas v1 monitoring | Manager, indexer, dashboard active; both LT-01 and MAIN-01 registered agents active |
+| MAIN-01 manager-side FIM | Post-boot start and completion observed |
+| Security alerts | 32 alerts after boot cutoff at the validation time; included successful SSH authentications, PAM sessions, sudo activity and agent startup |
+
+The local service journal confirms agent startup. Manager-side FIM timestamps and recent alerts demonstrate end-to-end monitoring recovery rather than just process health. Container health proves startup, not a new full storage lifecycle test; the prior Floci acceptance evidence remains applicable at its original scope. Auditd installation and service availability are validated, not complete audit-rule coverage. Reported assessment changes require independent applicability and effective-setting review in private GRC.
+
+**Disposition:** Scoped operational commissioning checkpoint passed, including the previously outstanding reboot gate. Final system acceptance remains open for extended stability/combined-load and sleep/resume, remaining peripherals, applicable hardening, fresh denied-path/off-site checks and independent recovery. No formal control effectiveness or ISO/IEC 27001 conformity is claimed. No future HOST-01 or AUTO-01 implementation is implied.

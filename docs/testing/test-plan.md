@@ -13,11 +13,11 @@
 | KVM | Disposable live Mint guest boot and network passed; persistent disk untested |
 | Nextcloud | Sync passed after CA trust and stale antivirus socket correction; permanent socket fix unverified |
 | Docker/Floci | Four-provider storage lifecycle, persistence, restricted remote access and reboot passed |
-| SSH | Authorized login and earlier scoped denial checks passed; December 19 Tailscale restart and SSH readiness recovery verified; full reboot and NetBird migration open |
+| SSH | Authorized login and earlier scoped denial checks passed; December 19 Tailscale restart and SSH readiness recovery verified; controlled full reboot and authorized login passed; NetBird migration and fresh denied-path/off-site checks open |
 | Security | UFW/AppArmor reviewed earlier; secure boot reconfirmed; Wazuh enrollment, manager-side FIM and event delivery verified; formal hardening and assurance open |
 | Auditd | Installed, active and enabled; no custom rules or Wazuh ingestion; configuration deferred |
 | Package/service health | apt check and dpkg audit passed; no reported upgrades or failed units; intentional Wazuh hold |
-| Full post-change reboot | Pending — console unlock, scoped SSH, monitoring and core services to be rechecked |
+| Full post-change reboot | Passed (scoped), December 19 — SSH and readiness checks, five core services active/enabled, five Floci containers running (four providers healthy), Secure Boot enabled, zero failed units, manager FIM and 32 post-boot alerts received |
 | Recovery | Timeshift snapshot created; private DRP design direction documented; independent backup/restore and approval pending |
 | Peripherals | Core desktop peripherals reported working; gamepad unresolved |
 | Live cloud, streaming | Not validated |

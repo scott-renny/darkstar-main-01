@@ -17,7 +17,7 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 
 ## Current baseline
 
-**Last user-confirmed commissioning work:** 2026-12-19. [December 18–19 checkpoint](docs/build/commissioning-journal.md#entry-006--maintenance-ssh-resilience-and-soc-onboarding-2026-12-1819): updates, SSH readiness recovery, Wazuh telemetry and initial assessment; full reboot and hardening remain open.
+**Last user-confirmed commissioning work:** 2026-12-19. [December 18–19 checkpoint](docs/build/commissioning-journal.md#entry-006--maintenance-ssh-resilience-and-soc-onboarding-2026-12-1819): updates, SSH readiness recovery, Wazuh telemetry and initial assessment; [controlled reboot checkpoint](docs/build/commissioning-journal.md#entry-007--controlled-reboot-and-endpoint-telemetry-acceptance-2026-12-19) passed; hardening and remaining acceptance open.
 
 | Area | Recorded state |
 |---|---|
@@ -44,7 +44,7 @@ The user-confirmed baseline includes BIOS protections, the recommended NVIDIA dr
 | Daily desktop and development | Operational, scoped validation |
 | Local virtualization | Live guest boot and networking verified |
 | Local cloud learning | Floci storage lifecycle and restricted remote access verified |
-| Remote administration | Tailscale and scoped SSH verified, including service restart recovery; full reboot pending; NetBird migration planned |
+| Remote administration | Tailscale and scoped SSH verified after service restart and controlled full reboot; NetBird migration planned |
 | Endpoint monitoring | Wazuh active with manager-side FIM and security alerts verified; auditd installed; formal assessment and audit-log integration pending |
 | Independent recovery | DRP design direction documented; storage, approved implementation and restore pending |
 | Streaming and final acceptance | Open |
@@ -57,7 +57,7 @@ Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during t
 
 ## December 19 operational checkpoint
 
-Package integrity passed, no upgrades or failed units were reported, and Secure Boot was enabled. The SSH readiness fix was validated through a Tailscale service restart; Wazuh joined the existing Atlas manager and delivered telemetry. Auditd is active without custom rules or Wazuh collection. Full reboot validation, independent recovery, extended stability and formal risk-based hardening remain open. See the [commissioning journal](docs/build/commissioning-journal.md).
+Package integrity passed, no upgrades or failed units were reported, and Secure Boot was enabled. The SSH readiness fix was validated through a Tailscale service restart; Wazuh joined the existing Atlas manager and delivered telemetry. Auditd is active without custom rules or Wazuh collection. A subsequent controlled full reboot passed: SSH, Tailscale, Docker, Wazuh and auditd active/enabled; five Floci containers started; Secure Boot enabled, zero failed units; manager-side FIM and 32 new alerts received. Independent recovery, extended stability and formal risk-based hardening remain open. See the [commissioning journal](docs/build/commissioning-journal.md).
 
 ## Scope and next work
 

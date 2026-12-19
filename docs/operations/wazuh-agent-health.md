@@ -40,7 +40,7 @@ Stop for an unexpected manager identity, certificate failure, duplicate active a
 
 ## Validation gate
 
-December 19: manager metadata recovery, local scan completion, manager-side FIM timestamps and event delivery verified; full reboot, revoked-key recovery, vulnerability visibility, auditd ingestion and broader failure/recovery tests remain open. No new enrollment access was opened. See the [commissioning journal](../build/commissioning-journal.md).
+December 19: manager metadata recovery, local scan completion, manager-side FIM timestamps and event delivery verified. Controlled full reboot subsequently passed with automatic agent startup, manager FIM timestamps and 32 new alerts observed; revoked-key recovery, vulnerability visibility, auditd ingestion and broader failure/recovery tests remain open. No new enrollment access was opened. See the [commissioning journal](../build/commissioning-journal.md).
 
 ## Official reference
 

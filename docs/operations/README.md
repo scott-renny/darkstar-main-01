@@ -18,7 +18,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 |---|---|---|
 | [Linux Mint Update and Rollback](linux-mint-update-and-rollback.md) | Planned | package, Flatpak, firmware, kernel, reboot, and rollback paths tested |
 | [Backup, Encrypted Recovery, and Rebuild](backup-encrypted-recovery-and-rebuild.md) | Planned — DRP dependency | backup, isolated restore, LUKS recovery, and trusted rebuild exercised |
-| [Wazuh Agent Health and Re-enrollment](wazuh-agent-health.md) | Draft — scoped onboarding and recovery verified | Full reboot and remaining failure/recovery paths pending |
+| [Wazuh Agent Health and Re-enrollment](wazuh-agent-health.md) | Draft — scoped onboarding and recovery verified | Controlled reboot passed; remaining failure/recovery paths pending |
 | [Endpoint Isolation and Reconnection](endpoint-isolation-and-reconnection.md) | Planned | isolation and approved reconnection tested without losing evidence |
 | [NVIDIA and Display Recovery](nvidia-display-recovery.md) | Planned | graphical failure recovered through a prior kernel or validated driver path |
 | [Hardware Security-Key Recovery](hardware-security-key-recovery.md) | Planned | primary-key loss simulated with a tested backup factor |

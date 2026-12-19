@@ -27,3 +27,7 @@
 | Staged dual GPUs | Planned only: RTX 3060 primary and RTX 3050 secondary; hardware and inference placement validation pending |
 
 Scoped engineering commissioning passed; final system acceptance remains open. See [commissioning journal](../build/commissioning-journal.md) and [Floci operations](../operations/floci.md).
+
+## Risk-based hardening lab support (December 19)
+
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.

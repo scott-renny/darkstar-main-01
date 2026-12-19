@@ -15,3 +15,7 @@
 NetBird migration planned. Wazuh enrollment, manager-side FIM and scoped event receipt verified December 19. The distro-independent CIS scan established a baseline for private GRC review. Auditd is active; custom audit rules and Wazuh audit ingestion are deferred. Complete risk-based hardening only after commissioning; tailor controls to the workstation role, document exceptions and retest. Broader formal assurance remains unverified. Keep secrets and private addressing outside public Git. [Floci access details](../operations/floci.md).
 
 December 19 controlled reboot follow-up: Secure Boot remained enabled, Wazuh and auditd started automatically, and manager-side FIM and post-boot alerts were received. This is scoped operational recovery evidence, not verification of audit rules, immutable audit configuration, all applicable controls or formal conformity.
+
+## Risk-based hardening lab support (December 19)
+
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.

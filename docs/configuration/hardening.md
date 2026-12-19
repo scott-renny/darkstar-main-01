@@ -18,7 +18,7 @@ December 19 controlled reboot follow-up: Secure Boot remained enabled, Wazuh and
 
 ## Risk-based hardening lab support (December 19)
 
-The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Steps 1–4 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) were observed and reviewed on December 19; the next read-only audit and agent discovery is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. Steps 1–5 of the [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) were observed and reviewed on December 19; the next read-only platform and package discovery is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
 
 ## Post-commissioning observation — December 19
 
@@ -29,3 +29,5 @@ The subsequent read-only SSH policy inspection was consistent with intended rest
 The compatibility firewall rule inventory and interface/forwarding state were observed on December 19. Host and workload-managed filtering layers were reviewed; the observed bindings and ingress restrictions were consistent with the scoped workstation design. Full native-hook, overlay-policy and active reachability validation remain separate. Exact rule matrix and observations are retained privately; no changes were made.
 
 The subsequent native base-hook and workload/overlay status observation was consistent with the prior inventory and intended local scope. No new public sharing was reported. Current admin-policy validation and active authorized/denied path tests are distinct outstanding checks. No system or network change was made.
+
+The subsequent audit subsystem and Wazuh agent status review captured the existing configuration and service health for risk-based detection engineering. Coverage and log-collection limitations are tracked in existing private governance findings, with no changes to service configuration or formal control acceptance.

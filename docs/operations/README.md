@@ -32,3 +32,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 - Stop when the target device, storage device, package transaction, or recovery point is uncertain.
 - Preserve evidence before destructive repair when compromise is possible.
 - Keep MAIN-01-specific commands here and link to them from the wider DARKSTAR incident playbooks.
+
+## Engineering toolkit checkpoint
+
+[December 19 validation and constraints](../build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19): updates to manually installed Ollama and Conftest require explicit version/provenance checks, not unattended APT assumptions. The Wazuh package hold is intentional; coordinate version changes with the manager. Keep Ollama loopback-only; cloud processing of private data and paid usage require separate approval. Revalidate services and inference following a GPU change or reboot. Formal hardening and recovery remain separate gates.

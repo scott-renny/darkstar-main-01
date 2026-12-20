@@ -39,3 +39,5 @@ CV-03 initial clean control: failed (rc 2/access denied; no positive scan, exact
 CV-03A passed (scoped) — AppArmor denial confirmed for original path; enforcing profile unchanged; shared /tmp clean rc0 and EICAR rc1, matching local detection logs, both hashes unchanged, all ten services active and exact cleanup. CV-04 manager correlation prepared; central alert, startup, sustained impact and future loaded DB reload not yet verified.
 
 CV-04 passed (scoped) — two correlated native 52502/8 manager alert records through existing journald collector for one EICAR fixture, exact raw path and signature/time, no clean FOUND alert, structured path did not match; do not add redundant log sources. CV-05 startup enablement prepared, no actual boot test yet; dashboard/indexer, general protection coverage, future loaded signature update and steady-state impact remain open.
+
+CV-05 blocked before any approval or change: ClamD service/socket and FreshClam disabled at startup, reviewed scanner hashes/install metadata checked. CV-05A prepared to enable three verified units together, no restart or boot; require unchanged invocations and socket/health. Actual boot pending.

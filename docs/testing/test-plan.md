@@ -37,3 +37,5 @@ Phase 5 [ClamAV read-only compatibility preflight](https://github.com/scott-renn
 CV-03 initial clean control: failed (rc 2/access denied; no positive scan, exact cleanup passed); CV-03A diagnostic and confinement-aware retry prepared, no policy weakening. Do not interpret failure as an infection or an engine-detection result. Local positive/negative and central receipt remain open.
 
 CV-03A passed (scoped) — AppArmor denial confirmed for original path; enforcing profile unchanged; shared /tmp clean rc0 and EICAR rc1, matching local detection logs, both hashes unchanged, all ten services active and exact cleanup. CV-04 manager correlation prepared; central alert, startup, sustained impact and future loaded DB reload not yet verified.
+
+CV-04 passed (scoped) — two correlated native 52502/8 manager alert records through existing journald collector for one EICAR fixture, exact raw path and signature/time, no clean FOUND alert, structured path did not match; do not add redundant log sources. CV-05 startup enablement prepared, no actual boot test yet; dashboard/indexer, general protection coverage, future loaded signature update and steady-state impact remain open.

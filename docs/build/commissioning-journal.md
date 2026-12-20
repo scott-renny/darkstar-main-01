@@ -302,3 +302,9 @@ Warnings during the isolated Ansible test were non-blocking (deprecated DSA supp
 - Earlier controlled full reboot (Entry 007) passed before the newer tools were installed. Ollama enabled at boot, but its own post-install reboot behavior has not separately been exercised.
 
 **Disposition:** Scoped engineering commissioning passed. Begin a distinct risk-based hardening phase after preserving evidence; the initial CIS scan remains a pre-hardening baseline, not proof of compliance. Auditd rules and ingestion, SSH/firewall review, extended hardware/stability and sleep/resume tests, independent recovery and formal acceptance remain open. The staged dual-GPU plan retains the RTX 3050 6 GB as secondary when the RTX 3060 12 GB becomes primary; validate physical fit, motherboard lanes, power, cooling and model placement before changing hardware. VRAM totals are not interchangeable unified memory. Do not expose the Ollama API or route sensitive telemetry to cloud models without separate review. BISHOP remains owner-led; no AI SOC or deployed BISHOP integration established by this checkpoint.
+
+## December 20 scoped validation
+
+Native FIDO2 tooling was installed from the configured distribution repositories; package integrity passed. Three physical authenticators were discovered and PIN-protected credential metadata verified without resets. Phishing-resistant two-step login was enrolled and independently validated with all three devices for a supported service, including safe migration of a legacy registration. A separate resident-passkey enrollment failed on Linux with two authenticators; cross-platform validation is deferred. Existing access was preserved. Local OS login, SSH integration, mobile use, and simulated loss/revocation/replacement are not yet verified. Private account and inventory details are retained in the GRC source of record.
+
+See [hardware authentication and recovery](../operations/hardware-security-key-recovery.md).

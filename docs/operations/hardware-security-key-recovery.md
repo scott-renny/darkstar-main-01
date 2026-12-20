@@ -1,9 +1,9 @@
 # Hardware Security-Key Recovery
 
-**Status:** Planned  
+**Status:** Enrollment partially verified; recovery drill planned  
 **Owner:** MAIN-01 Identity Owner  
-**Version:** 0.1  
-**Last reviewed:** 2026-08-14
+**Version:** 0.2  
+**Last reviewed:** 2026-12-20
 
 ## Purpose
 
@@ -39,4 +39,8 @@ Enroll and recover phishing-resistant authentication on MAIN-01 without creating
 
 ## Validation gate
 
-This runbook remains Planned until loss of the primary key is simulated and the backup-factor, revocation, replacement, and audit steps succeed.
+Recovery acceptance remains Planned until loss of the primary key is simulated and the backup-factor, revocation, replacement, and audit steps succeed.
+
+## December 20 scoped validation
+
+Native FIDO2 tooling was installed from the configured distribution repositories; package integrity passed. Three physical authenticators were discovered and PIN-protected credential metadata verified without resets. Phishing-resistant two-step login was enrolled and independently validated with all three devices for a supported service, including safe migration of a legacy registration. A separate resident-passkey enrollment failed on Linux with two authenticators; cross-platform validation is deferred. Existing access was preserved. Local OS login, SSH integration, mobile use, and simulated loss/revocation/replacement are not yet verified. Private account and inventory details are retained in the GRC source of record.

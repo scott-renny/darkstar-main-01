@@ -45,7 +45,7 @@ The user-confirmed baseline includes BIOS protections, the recommended NVIDIA dr
 | Local virtualization | Live guest boot and networking verified |
 | Local cloud learning | Floci storage lifecycle and restricted remote access verified |
 | Remote administration | Tailscale and scoped SSH verified after service restart and controlled full reboot; NetBird migration planned |
-| Endpoint monitoring | Wazuh active with manager-side FIM and security alerts verified; auditd installed; formal assessment and audit-log integration pending |
+| Endpoint monitoring | Wazuh 5.0.0 active; private-overlay telemetry and ClamAV detection centrally verified; auditd active; formal assurance remains open |
 | Engineering toolkit | Terraform 1.17.3, ansible-core 2.21.7, PowerShell 7.7.1 and Conftest 0.71.1 installed and scoped checks passed |
 | Local AI | Ollama 0.40.24 active, loopback only; Qwen3 4B local GPU inference passed; cloud sign-in linked, cloud inference blocked by HTTP 402 |
 | Independent recovery | DRP design direction documented; storage, approved implementation and restore pending |
@@ -110,3 +110,7 @@ The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-l
 ## Risk-based hardening lab support (December 19)
 
 The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+
+## December 21–22 Wazuh 5 checkpoint
+
+Agent 5.0.0 matches the Atlas manager; connected and transmitting after targeted removal of old installer, repository/key and migration files. ClamAV daemon and updater, auditd, SSH and overlay services remained active. Active configuration was validated and preserved; the Linux package hold requires coordinated signed maintenance. [Agent health runbook](docs/operations/wazuh-agent-health.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).

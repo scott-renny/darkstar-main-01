@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21 — Wazuh 5 production acceptance
+
+- Coordinated Wazuh 5 agent migration, ClamAV telemetry and package hold verified; retired legacy package source and identified rollback/installer files. Active configuration and service health preserved.
+
 **Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
 
 

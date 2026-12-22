@@ -2,10 +2,10 @@
 
 **Status:** Draft — scoped onboarding and connection recovery validated  
 **Owner:** MAIN-01 Operations  
-**Version:** 0.2  
-**Last reviewed:** 2026-12-19
+**Version:** 0.3  
+**Last reviewed:** 2026-12-21
 
-MAIN-01 is enrolled with the interim Atlas v1 manager. Agent 4.14.11 matches the manager, is held to avoid uncoordinated upgrades, and is enabled at boot. Manual enrollment was used with automatic enrollment and manager enrollment listener disabled. Do not enable the listener for routine recovery.
+MAIN-01 is enrolled with the interim Atlas v1 Wazuh 5 manager. Agent 5.0.0 matches the manager and is held to avoid uncoordinated upgrades. The approved native HTTPS agent path replaces legacy agent transport; legacy 4.x repository/key removed. Use only verified vendor-signed manager-compatible packages and coordinated maintenance; do not enable the retired listener or follow the historical 4.x enrollment procedure.
 
 ## Purpose
 
@@ -29,7 +29,7 @@ Validate on the manager that the expected MAIN-01 identity is active and recent 
 4. Verify the configured manager, protocol, port, and certificate expectations without exposing secrets.
 5. If the local key or manager record is invalid, approve re-enrollment and revoke the superseded record.
 6. Prefer approved manual registration and secure key import; keep the enrollment listener disabled. Do not publish or paste an enrollment key into documentation.
-7. Confirm the signed repository and manager-compatible agent version before installation or upgrade; coordinate the package hold with the manager lifecycle.
+7. Verify vendor signature and manager-compatible agent version using the approved maintenance path; no Wazuh 5 APT feed was confirmed at acceptance. Coordinate and review the hold with the manager lifecycle.
 8. Enroll with the permanent MAIN-01 asset identity. Verify status, OS metadata, group and new telemetry before revoking any obsolete registration.
 9. If the agent connects but metadata and group database lookup are undefined, collect manager logs, storage and service status. A controlled manager restart resolved this symptom during onboarding; coordinate an interruption and verify all central services and other agents. Do not manually modify the database.
 10. Validate connection, inventory, file-integrity monitoring, configuration assessment, vulnerability visibility, and relevant journal collection.
@@ -45,3 +45,5 @@ December 19: manager metadata recovery, local scan completion, manager-side FIM 
 ## Official reference
 
 - [Wazuh Linux agent deployment](https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-linux.html)
+
+December 21–22: agent connected, new telemetry and scoped ClamAV test confirmed centrally; configuration validity and health preserved during cleanup. Do not use historical agent IDs or Wazuh 4 tooling without version-specific validation. [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).

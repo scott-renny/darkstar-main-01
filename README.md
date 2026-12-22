@@ -114,3 +114,5 @@ The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott
 ## December 21–22 Wazuh 5 checkpoint
 
 Agent 5.0.0 matches the Atlas manager; connected and transmitting after targeted removal of old installer, repository/key and migration files. ClamAV daemon and updater, auditd, SSH and overlay services remained active. Active configuration was validated and preserved; the Linux package hold requires coordinated signed maintenance. [Agent health runbook](docs/operations/wazuh-agent-health.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+
+December 22: MAIN-01 remained one of the three agents with recent central telemetry after Atlas maintenance. No additional workstation hardening or recovery test is claimed. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).

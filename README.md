@@ -109,10 +109,14 @@ The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-l
 
 ## Risk-based hardening lab support (December 19)
 
-The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) is prepared, not executed. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) was observed within scope; later scoped passive IDS acceptance is recorded below. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
 
 ## December 21–22 Wazuh 5 checkpoint
 
 Agent 5.0.0 matches the Atlas manager; connected and transmitting after targeted removal of old installer, repository/key and migration files. ClamAV daemon and updater, auditd, SSH and overlay services remained active. Active configuration was validated and preserved; the Linux package hold requires coordinated signed maintenance. [Agent health runbook](docs/operations/wazuh-agent-health.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
 
 December 22: MAIN-01 remained one of the three agents with recent central telemetry after Atlas maintenance. No additional workstation hardening or recovery test is claimed. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+
+## December 26–27 passive IDS acceptance
+
+[Sanitized production record](docs/operations/suricata-ids-acceptance-2026-12-27.md) — passive capture, targeted tuning, exact controlled detection correlation, rotation and known-good maintenance recovery passed; initial package collision and rollback were corrected. IPS, wider visibility, independent recovery and full assurance remain open. [Engineering journal](https://scott-renny.github.io/journal/main-01-passive-ids-production-acceptance.html).

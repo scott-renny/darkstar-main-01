@@ -124,3 +124,7 @@ CV-13 prepared — permanent activation of exact tested candidate only: protecte
 ## December 21–22 monitoring lifecycle update
 
 Wazuh 5 agent migration, fresh telemetry, and native ClamAV test ingestion passed within scope; earlier 4.x examples and custom rules are historical, not current deployment instructions. Independent recovery, wider detection coverage and formal control assurance remain open. [Acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+
+## December 26–27 — Passive IDS scoped production acceptance
+
+[Sanitized operational acceptance](../operations/suricata-ids-acceptance-2026-12-27.md): Suricata 8.0.9, passive Wi-Fi capture, 53,821 baseline rules (zero failed/skipped), zero negative and three positive local/central events, exact agent attribution, temporary signature removed and original configuration restored. Protected services 10/10, zero failed units; startup and timer enabled without sensor restart. Natural rotation and known-good maintenance recovery passed. Actual reboot/first unattended maintenance, changed-rule failure, broader coverage, IPS, retention and independent recovery remain open. This supersedes earlier passive IDS planning, not the broader hardening/assurance gates.

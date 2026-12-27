@@ -36,3 +36,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 ## Engineering toolkit checkpoint
 
 [December 19 validation and constraints](../build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19): updates to manually installed Ollama and Conftest require explicit version/provenance checks, not unattended APT assumptions. The Wazuh package hold is intentional; coordinate version changes with the manager. Keep Ollama loopback-only; cloud processing of private data and paid usage require separate approval. Revalidate services and inference following a GPU change or reboot. Formal hardening and recovery remain separate gates.
+
+## Passive IDS
+
+[Suricata operations and scoped acceptance](suricata-ids-acceptance-2026-12-27.md) — maintain staged updates, known-good recovery and verified rotation; review first unattended execution and reboot. Inline enforcement requires separate design and approval.

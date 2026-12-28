@@ -40,3 +40,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 ## Passive IDS
 
 [Suricata operations and scoped acceptance](suricata-ids-acceptance-2026-12-27.md) — maintain staged updates, known-good recovery and verified rotation; review first unattended execution and reboot. Inline enforcement requires separate design and approval.
+
+## Selective prevention
+
+[Scoped IPS acceptance](selective-ips-acceptance-2026-12-27.md) records the subsequent controlled prevention and reboot validation; further enforcement requires separate authorization.

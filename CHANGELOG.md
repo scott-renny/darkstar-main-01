@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27 — Selective IPS acceptance
+
+- Preserved passive IDS, verified scoped selective prevention, benign controls and controlled reboot; broader coverage and independent recovery remain open. [Record](docs/operations/selective-ips-acceptance-2026-12-27.md).
+
 ## 2026-12-27 — Scoped passive IDS production acceptance
 
 - Suricata 8.0.9 passive capture, 53,821 restored production rules, controlled local/central 0 negative and 3 positive with exact sensor attribution, native log reopening and transactional known-good recovery validated. Boot and maintenance activation passed; actual reboot and first unattended MAIN run pending. [Record](docs/operations/suricata-ids-acceptance-2026-12-27.md).

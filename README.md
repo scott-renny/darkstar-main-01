@@ -120,3 +120,7 @@ December 22: MAIN-01 remained one of the three agents with recent central teleme
 ## December 26–27 passive IDS acceptance
 
 [Sanitized production record](docs/operations/suricata-ids-acceptance-2026-12-27.md) — passive capture, targeted tuning, exact controlled detection correlation, rotation and known-good maintenance recovery passed; initial package collision and rollback were corrected. IPS, wider visibility, independent recovery and full assurance remain open. [Engineering journal](https://scott-renny.github.io/journal/main-01-passive-ids-production-acceptance.html).
+
+## Latest security acceptance
+
+- [Selective IPS acceptance — 2026-12-27](docs/operations/selective-ips-acceptance-2026-12-27.md) — scoped technical acceptance; broader assurance, retention and recovery remain open.

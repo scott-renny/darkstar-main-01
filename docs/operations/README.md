@@ -44,3 +44,5 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 ## Selective prevention
 
 [Scoped IPS acceptance](selective-ips-acceptance-2026-12-27.md) records the subsequent controlled prevention and reboot validation; further enforcement requires separate authorization.
+
+[December 28 central capacity and telemetry review](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh-capacity-audit-2026-12-28.md) identified sensor-specific alert concentration for follow-up. No local rule or configuration change; verify representative local evidence before further tuning.

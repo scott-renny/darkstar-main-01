@@ -37,6 +37,21 @@ This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation an
 
 The user-confirmed baseline includes BIOS protections, the recommended NVIDIA driver, cleared software updates, a verified QEMU/KVM connection, a first Timeshift snapshot, and desktop customization. The snapshot is not an independent backup, a disposable live VM boot and network test passed, and short CPU, memory and GPU load tests passed; extended uptime remains open.
 
+
+## Engineering role overview
+
+```mermaid
+flowchart TD
+    A[Linux engineering workstation] --> B[Desktop and development]
+    A --> C[Local virtualization]
+    A --> D[Local cloud learning]
+    A --> E[Engineering toolkit and local AI]
+    A --> F[Remote administration and endpoint monitoring]
+    A -. Open acceptance gate .-> G[Independent recovery]
+```
+
+Based on the documented December 19 commissioning checkpoint, not a new live audit. Source: [commissioning journal](docs/build/commissioning-journal.md).
+
 ## Engineering capability status
 
 | Capability | Status |

@@ -17,7 +17,7 @@ One Docker Engine 29.10.2 / Compose 5.8.1 deployment serves AWS, Azure, GCP, OCI
 
 ## Operation
 
-On Linux workstation, run `cd /opt/stacks/floci && sudo docker compose ps`. Start with `sudo docker compose up -d`; inspect logs with `sudo docker compose logs --tail=100`. Do not remove volumes during routine maintenance. Review image digests and release notes before deliberate upgrades.
+On the Linux workstation, run `cd /opt/stacks/floci && sudo docker compose ps`. Start with `sudo docker compose up -d`; inspect logs with `sudo docker compose logs --tail=100`. Do not remove volumes during routine maintenance. Review image digests and release notes before deliberate upgrades.
 
 On the authorized laptop, run `ssh floci` and keep the tunnel open. Open http://127.0.0.1:4500 locally; APIs use the same loopback ports as the host. Close the tunnel with Ctrl+C. No LAN or public port publication is required.
 

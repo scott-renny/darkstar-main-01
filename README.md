@@ -3,7 +3,7 @@
 **Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
 
 
-# DARKSTAR-MAIN-01
+# Linux Engineering Workstation
 ### Linux Mint Cinnamon workstation and engineering control node
 
 ![status: commissioning](https://img.shields.io/badge/status-commissioning-d97706?style=flat-square)
@@ -13,7 +13,7 @@
 
 </div>
 
-This repository documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Scoped engineering commissioning passed December 19; formal acceptance and risk-based hardening remain open.
+This repository documents primary Linux engineering workstation, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Scoped engineering commissioning passed December 19; formal acceptance and risk-based hardening remain open.
 
 ## Current baseline
 
@@ -78,7 +78,7 @@ Package integrity passed, no upgrades or failed units were reported, and Secure 
 
 ## Scope and next work
 
-MAIN-01 is intended for daily computing, development, administration of DARKSTAR systems, dashboards, temporary labs, and later streaming. Its current role is an operator workstation; long-running household services and specialized isolated workloads belong on their designated systems.
+primary workstation is intended for daily computing, development, administration of DARKSTAR systems, dashboards, temporary labs, and later streaming. Its current role is an operator workstation; long-running household services and specialized isolated workloads belong on their designated systems.
 
 Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading showed no critical warnings or media errors. Recovery USB boot passed before and after the Secure Boot dbx update to 20260707; short CPU, memory and GPU tests passed. The private DRP design direction is documented; independent backup requires capacity, authorization and measured restore acceptance; extended uptime, gamepad troubleshooting, live cloud authentication and final acceptance remain open. Streaming remains later work. The Windows 10 migration audit was attempted on December 12 but deferred because the source workstation produced no display; see the [commissioning checkpoint](docs/build/commissioning-journal.md#entry-003--legacy-workstation-migration-checkpoint-2026-12-12).
 
@@ -98,7 +98,7 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 
 - [Commissioning journal](docs/build/commissioning-journal.md)
 - [December 5–6 security, configuration, and validation](docs/build/commissioning-journal.md#entry-002--security-configuration-and-validation)
-- [Public portfolio journal entry](https://scott-renny.github.io/journal/building-darkstar-main-01.html)
+- Public portfolio journal entry (historical commissioning record)
 - [Hardware assembly and first POST](docs/build/build-day.md)
 - [Linux Mint deployment](docs/configuration/linux-mint.md)
 - [Desktop, display, login, and RGB configuration](docs/configuration/desktop.md)
@@ -116,21 +116,21 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 
 This repository is public. Do not add passwords, recovery keys, serial numbers, order numbers, public IPs, private network details, unredacted host configuration, or unsanitized screenshots. See [SECURITY.md](SECURITY.md).
 
-Windows endpoint counterpart: [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) — Windows administration and shared cloud learning.
+Windows endpoint counterpart: Windows endpoint — Windows administration and shared cloud learning.
 
 ## Local AI evaluation and planned integration
 
-The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses MAIN-01 for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Ollama 0.40.24 is installed on the current hardware using a dedicated service account and loopback-only API; Qwen3:4b answered a synthetic prompt with 100% GPU allocation (4096 context). Hybrid capability is enabled but the cloud test returned HTTP 402; no paid access or real telemetry processing is approved. No dedicated AI SOC deployment or continuous SOC server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. MAIN-01 is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.
+The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses primary workstation for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Ollama 0.40.24 is installed on the current hardware using a dedicated service account and loopback-only API; Qwen3:4b answered a synthetic prompt with 100% GPU allocation (4096 context). Hybrid capability is enabled but the cloud test returned HTTP 402; no paid access or real telemetry processing is approved. No dedicated AI SOC deployment or continuous SOC server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. primary workstation is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.
 
 ## Risk-based hardening lab support (December 19)
 
-The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) was observed within scope; later scoped passive IDS acceptance is recorded below. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; MAIN-01 owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
+The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-hardening-labs.md) cross-references existing lab IDs and acceptance gates. The [Phase 1 read-only procedure](https://github.com/scott-renny/darkstar-labs/blob/main/docs/main-01-security-discovery.md) was observed within scope; later scoped passive IDS acceptance is recorded below. Lab procedures and sanitized evidence stay in DARKSTAR-LABS; primary workstation owns operational configuration and acceptance, and private DARKSTAR-GRC owns governance records. Formal assurance and independent recovery remain open.
 
 ## December 21–22 Wazuh 5 checkpoint
 
 Agent 5.0.0 matches the Atlas manager; connected and transmitting after targeted removal of old installer, repository/key and migration files. ClamAV daemon and updater, auditd, SSH and overlay services remained active. Active configuration was validated and preserved; the Linux package hold requires coordinated signed maintenance. [Agent health runbook](docs/operations/wazuh-agent-health.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
 
-December 22: MAIN-01 remained one of the three agents with recent central telemetry after Atlas maintenance. No additional workstation hardening or recovery test is claimed. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+December 22: primary workstation remained one of the three agents with recent central telemetry after Atlas maintenance. No additional workstation hardening or recovery test is claimed. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
 
 ## December 26–27 passive IDS acceptance
 

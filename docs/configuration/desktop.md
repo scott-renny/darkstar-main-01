@@ -1,6 +1,7 @@
 # Desktop, Display, Login, and RGB Configuration
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-**System:** DARKSTAR-MAIN-01  
+**System:** Linux workstation  
 **Configuration period:** 2026-11-29 to 2026-12-05  
 **Status:** Two-monitor desktop and login-display order configured; some peripheral and RGB support remains limited.
 

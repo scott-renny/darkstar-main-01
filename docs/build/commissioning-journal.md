@@ -194,9 +194,13 @@ GNOME Disks was reported to show no SMART view for the drive, so `nvme-cli` (pac
 Remaining work includes memory and thermal stability, NVIDIA driver and firmware package review, recovery media boot before the dbx change and validation afterward, independent backup and restore, final application and peripheral checks, a VM workload test, and the remaining acceptance review.
 
 
-## Entry 003 — Legacy workstation migration checkpoint (2026-12-12)
+## Entry 003 — Legacy workstation migration checkpoint (2026-12-12; follow-up 2027-01-01)
 
-On 2026-12-12, the legacy Windows 10 desktop was reconnected after approximately two weeks without AC power. Fans and lights operated and faint startup activity was audible, but the monitor reported no input. POST was not confirmed. A 30-minute AC standby trial produced no improvement. A depleted CMOS battery is suspected, not diagnosed; the owner plans to verify the battery type, obtain a replacement before December 19 and retry. The migration audit is deferred; no data was transferred or sanitized. The owner plans to move peripherals to MAIN-01 and continue commissioning. Selective migration through existing Nextcloud is planned, subject to capacity and access checks; direct storage access is a fallback. Preserve original storage until migration, backup/restore and retirement gates are satisfied. Hardware disposition remains undecided.
+On 2026-12-12, the legacy Windows 10 desktop was reconnected after approximately two weeks without AC power. Fans and lights operated and faint startup activity was audible, but the monitor reported no input. POST was not confirmed. A 30-minute AC standby trial produced no improvement. A depleted CMOS battery was suspected, not diagnosed; the migration audit was deferred and no data was transferred or sanitized.
+
+**Follow-up — 2027-01-01:** The CMOS battery was replaced. The desktop subsequently reached POST and ASUS BIOS setup, and the existing Windows installation booted successfully. Initial hardware enumeration and drive reliability counters were collected. This demonstrates functional startup recovery after the intervention, but does not conclusively establish the original root cause or qualify the system for handover. A non-working chassis fan, memory and extended storage diagnostics, data preservation, repeat cold-boot/settings-retention tests and Linux Mint compatibility remain outstanding. No drive was erased and no operating system was installed.
+
+The independent personal-system case study is the authoritative technical record: [ITC-2026-002 — Legacy Desktop Recovery, Linux Migration & Asset Repurposing](https://github.com/scott-renny/it-technical-case-studies/tree/main/cases/2026/ITC-2026-002-legacy-desktop-recovery). This commissioning journal records the migration dependency and outcome without duplicating that case's diagnostic evidence. Preserve original storage until recovery, migration and disposition gates are satisfied.
 
 ## Entry 004 — Laptop remote-access follow-up (2026-12-12)
 

@@ -1,12 +1,12 @@
 # Version and Lifecycle History
 > **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-**Repository identity — December 13, 2026:** The existing original workstation build repository was renamed to `WORKSTATION_HOSTNAME` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical original workstation project references remain valid for their original period.
+**Repository identity — December 13, 2026:** The original workstation repository was renamed to align with DARKSTAR SYSTEMS. Its project history was preserved; this was not a replacement build. Historical references remain valid for their original period.
 
 
 ## Linux workstation — initial deployed and commissioning baseline
 
-The former original workstation build workstation project now documents Linux workstation, the Linux engineering workstation and administration/control node for the DARKSTAR ecosystem.
+The original workstation build record documents the Linux engineering workstation and its administration/control role within DARKSTAR SYSTEMS.
 
 ### Installed initial hardware
 

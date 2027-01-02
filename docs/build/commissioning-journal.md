@@ -1,9 +1,10 @@
-# MAIN-01 Commissioning Journal
+# Linux workstation Commissioning Journal
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 ## Entry 001 — Build, deployment, and commissioning record
 
-**System:** DARKSTAR-MAIN-01  
-**Earlier project name:** Project Cerberus  
+**System:** Linux workstation  
+**Earlier project name:** original workstation build  
 **Event period covered:** 2026-11-28 through 2026-12-05  
 **Status at last recorded check:** Installed and operating at the desktop; commissioning and acceptance remain in progress.
 
@@ -40,7 +41,7 @@ The BIOS audit recorded these settings as enabled: Fan Fail Warning, CPU Over Te
 
 ### 4. Linux Mint installation and verification
 
-Linux Mint 22.3 Cinnamon was installed on the 1 TB NVMe with full-disk encryption (LUKS) and LVM. The system hostname is `darkstar-main-01`.
+Linux Mint 22.3 Cinnamon was installed on the 1 TB NVMe with full-disk encryption (LUKS) and LVM. The system hostname is `WORKSTATION_HOSTNAME`.
 
 Recorded layout:
 
@@ -80,7 +81,7 @@ Installation issues and unresolved package state:
 - A Visual Studio Code `.tar.gz` download was initially selected; the official `.deb` path was then used, and VS Code was confirmed installed.
 - A DBeaver search returned “no matching packages.” The official download route was discussed, but a completed DBeaver installation is not confirmed.
 - Nextcloud/FileZilla and Remmina were discussed during setup; the final install state for these applications is not clear enough to claim.
-- Docker was deliberately deferred for HOST-01 rather than installed on MAIN-01.
+- Docker was deliberately deferred for shared-services platform rather than installed on Linux workstation.
 - GitHub, AWS, Azure, and Claude account authentication, plus Claude MCP/project permissions, remain pending.
 
 ### 6. KVM connection issue and correction
@@ -123,20 +124,20 @@ The following are not complete in the available record:
 - Final peripheral integration and full application inventory
 - Authentication for GitHub, AWS, Azure, Tailscale, and Claude
 - VM creation and workload validation
-- Key-based SSH on LT-01 → MAIN-01, MAIN-01 → Atlas v1, and LT-01 → Atlas v1
-- The temporary Wi-Fi/Ethernet handoff to LT-01
+- Key-based SSH on Windows endpoint → Linux workstation, Linux workstation → legacy server, and Windows endpoint → legacy server
+- The temporary Wi-Fi/Ethernet handoff to Windows endpoint
 - Firewall policy review, full system hardening, and final acceptance
 - The later Windows 10 file audit/migration
 - Streaming setup and broader DARKSTAR ecosystem work
 
-The host firewall is enabled, but its rules and the connections they allow or block have not been fully validated. The SSH routes and temporary network change are planned, not configured or tested. MAIN-01 is not yet documented as fully hardened or accepted for primary-workstation cutover.
+The host firewall is enabled, but its rules and the connections they allow or block have not been fully validated. The SSH routes and temporary network change are planned, not configured or tested. Linux workstation is not yet documented as fully hardened or accepted for primary-workstation cutover.
 
 ### Related GitHub records
 
 - [Hardware assembly and first POST](build-day.md)
 - [Linux Mint deployment](../configuration/linux-mint.md)
 - [Desktop, display, login, and RGB configuration](../configuration/desktop.md)
-- [Portfolio journal entry](https://scott-renny.github.io/journal/building-darkstar-main-01.html)
+- [Portfolio journal entry](https://scott-renny.github.io/journal/building-linux-workstation.html)
 
 ## Entry 002 — Security, configuration, and validation
 
@@ -204,7 +205,7 @@ The independent personal-system case study is the authoritative technical record
 
 ## Entry 004 — Laptop remote-access follow-up (2026-12-12)
 
-The designated Windows laptop was renamed DARKSTAR-LT-01; overlay identity was retained and Atlas access passed. MAIN-01 was offline, so its SSH path was not retested. The laptop configuration still selects a public identity file, consistent with the previously documented Bitwarden agent arrangement in Entry 002. The native Windows OpenSSH agent was intentionally disabled during that commissioning session. Verify the Bitwarden agent, vault unlock and intended identity before changing credentials; repeat the authorized login and relevant denial tests when MAIN-01 is available. No workstation-side changes were made.
+The designated Windows laptop was renamed Windows endpoint; overlay identity was retained and legacy server access passed. Linux workstation was offline, so its SSH path was not retested. The laptop configuration still selects a public identity file, consistent with the previously documented Bitwarden agent arrangement in Entry 002. The native Windows OpenSSH agent was intentionally disabled during that commissioning session. Verify the Bitwarden agent, vault unlock and intended identity before changing credentials; repeat the authorized login and relevant denial tests when Linux workstation is available. No workstation-side changes were made.
 
 ## Entry 005 — December 13 commissioning and Floci
 
@@ -227,9 +228,9 @@ Nextcloud certificate trust was corrected using the verified internal CA rather 
 
 ### Endpoint monitoring and triage
 
-- A Wazuh agent matching the current Atlas v1 manager (4.14.11) was installed using the signed vendor repository after signing-key fingerprint verification. The package is held against uncoordinated upgrades. Manual enrollment used a newly issued identity/key without opening the disabled enrollment listener; automatic enrollment was disabled, and private-overlay transport was verified.
+- A Wazuh agent matching the current legacy server manager (4.14.11) was installed using the signed vendor repository after signing-key fingerprint verification. The package is held against uncoordinated upgrades. Manual enrollment used a newly issued identity/key without opening the disabled enrollment listener; automatic enrollment was disabled, and private-overlay transport was verified.
 - The agent connected, but the manager initially displayed undefined status, missing OS/group metadata and database errors. After evidence review, a controlled manager restart resolved the registration issue without manual database edits. Manager, indexer and dashboard reported active; both workstation and laptop agents reported active. The agent database and default group were present.
-- The MAIN-01 agent was enabled at boot and restarted. Locally, file integrity scanning, configuration assessment and system inventory completed; manager-side FIM start/end times and 207 alerts after the restart cutoff were observed, including SSH/PAM and sudo events. This verifies scoped telemetry delivery, not coverage of every source or vulnerability detection.
+- The Linux workstation agent was enabled at boot and restarted. Locally, file integrity scanning, configuration assessment and system inventory completed; manager-side FIM start/end times and 207 alerts after the restart cutoff were observed, including SSH/PAM and sudo events. This verifies scoped telemetry delivery, not coverage of every source or vulnerability detection.
 - Repeated rootcheck warnings were investigated: OpenRGB was running from a user-owned FUSE AppImage mount; the user could stat the mount while root received permission denied. That observation supports a likely false positive for this specific mount anomaly, not proof of a compromise-free host. Detection remains enabled and no broad exclusion was applied.
 - The distro-independent CIS assessment ran and established a pre-hardening baseline. Detailed check results, applicability decisions and remediation priorities belong in private GRC records. The scan is not a certification or compliance determination.
 - Auditd was installed, enabled and active; the kernel audit status showed no lost records or backlog at the check. No custom audit rules or Wazuh audit-log collection were present. Targeted configuration and validation are reserved for the post-commissioning hardening phase.
@@ -244,41 +245,41 @@ Nextcloud certificate trust was corrected using the verified internal CA rather 
 | Storage / memory | 762 GiB available on root; 26 GiB available memory |
 | Graphics | RTX 3050 6 GB; NVIDIA 595.112.07; idle point-in-time temperature 24°C |
 | Boot / encryption | Secure Boot enabled; existing LUKS/LVM layout observed |
-| Connectivity | LT-01 SSH after Tailscale restart passed; Wazuh private-overlay telemetry received |
+| Connectivity | Windows endpoint SSH after Tailscale restart passed; Wazuh private-overlay telemetry received |
 | Reboot | No package-triggered reboot requirement reported; controlled reboot acceptance still pending |
 
-Development inventory: Git, GitHub CLI, VS Code, Python 3, AWS/Azure/Google Cloud CLIs, Docker and virsh detected. Bitwarden, Flatseal, OBS Studio and Mission Center listed as Flatpaks. PowerShell, Terraform, Ansible and Ollama were not installed on MAIN-01 at the inventory check; none is an unconditional commissioning requirement. Docker's non-elevated socket permission denial was consistent with the existing sudo-managed model; no permission expansion made. Previous Floci and KVM test evidence is retained rather than repeated.
+Development inventory: Git, GitHub CLI, VS Code, Python 3, AWS/Azure/Google Cloud CLIs, Docker and virsh detected. Bitwarden, Flatseal, OBS Studio and Mission Center listed as Flatpaks. PowerShell, Terraform, Ansible and Ollama were not installed on Linux workstation at the inventory check; none is an unconditional commissioning requirement. Docker's non-elevated socket permission denial was consistent with the existing sudo-managed model; no permission expansion made. Previous Floci and KVM test evidence is retained rather than repeated.
 
 ### Acceptance boundary and next steps
 
-Finish a controlled full reboot with console unlock available, validate restricted SSH from LT-01, Wazuh agent/manager receipt, service startup, and relevant workload health. Extended uptime, sleep/resume, combined-load and hardware acceptance remain open; independent backup/restore awaits the DRP. The owner directed that full risk-based hardening of all systems follows commissioning, with benchmark applicability reviewed for a daily workstation; no blanket changes were applied. No production centralized SOC, automation or AI SOC is being moved to MAIN-01; Atlas v1 remains the interim manager and HOST-01 is the intended consolidated hosting/security system. No complete acceptance, off-site validation or formal control effectiveness is claimed.
+Finish a controlled full reboot with console unlock available, validate restricted SSH from Windows endpoint, Wazuh agent/manager receipt, service startup, and relevant workload health. Extended uptime, sleep/resume, combined-load and hardware acceptance remain open; independent backup/restore awaits the DRP. The owner directed that full risk-based hardening of all systems follows commissioning, with benchmark applicability reviewed for a daily workstation; no blanket changes were applied. No production centralized SOC, automation or AI SOC is being moved to Linux workstation; legacy server remains the interim manager and shared-services platform is the intended consolidated hosting/security system. No complete acceptance, off-site validation or formal control effectiveness is claimed.
 
 Related: [acceptance matrix](../testing/test-plan.md), [Wazuh runbook](../operations/wazuh-agent-health.md), [security baseline](../configuration/hardening.md) and [maintenance log](../operations/maintenance.md). Public evidence excludes connection addresses, keys, enrollment identifiers and raw logs.
 
 ## Entry 007 — Controlled reboot and endpoint telemetry acceptance (2026-12-19)
 
-The owner completed a controlled full reboot after the SSH readiness and Wazuh changes. Before restart, five Floci containers were running (four provider health checks healthy; UI running), the desktop session was idle, and systemd reported no active jobs. After the encrypted workstation restarted, authorized SSH from LT-01 succeeded without a manual service recovery in the supplied record. The remote uptime was ten minutes.
+The owner completed a controlled full reboot after the SSH readiness and Wazuh changes. Before restart, five Floci containers were running (four provider health checks healthy; UI running), the desktop session was idle, and systemd reported no active jobs. After the encrypted workstation restarted, authorized SSH from Windows endpoint succeeded without a manual service recovery in the supplied record. The remote uptime was ten minutes.
 
 | Post-reboot check | Result |
 |---|---|
-| SSH and Tailscale | Active and enabled; authorized LT-01 login passed |
+| SSH and Tailscale | Active and enabled; authorized Windows endpoint login passed |
 | SSH readiness | Both pre-start validation and bounded interface readiness check exited successfully |
 | Docker | Active and enabled; all five existing Floci containers running; four provider containers healthy |
 | Wazuh Agent | Active and enabled, manager-compatible version 4.14.11 |
 | Auditd | Active and enabled |
 | Failed systemd units | Zero |
 | Secure Boot | Enabled |
-| Atlas v1 monitoring | Manager, indexer, dashboard active; both LT-01 and MAIN-01 registered agents active |
-| MAIN-01 manager-side FIM | Post-boot start and completion observed |
+| legacy server monitoring | Manager, indexer, dashboard active; both Windows endpoint and Linux workstation registered agents active |
+| Linux workstation manager-side FIM | Post-boot start and completion observed |
 | Security alerts | 32 alerts after boot cutoff at the validation time; included successful SSH authentications, PAM sessions, sudo activity and agent startup |
 
 The local service journal confirms agent startup. Manager-side FIM timestamps and recent alerts demonstrate end-to-end monitoring recovery rather than just process health. Container health proves startup, not a new full storage lifecycle test; the prior Floci acceptance evidence remains applicable at its original scope. Auditd installation and service availability are validated, not complete audit-rule coverage. Reported assessment changes require independent applicability and effective-setting review in private GRC.
 
-**Disposition:** Scoped operational commissioning checkpoint passed, including the previously outstanding reboot gate. Final system acceptance remains open for extended stability/combined-load and sleep/resume, remaining peripherals, applicable hardening, fresh denied-path/off-site checks and independent recovery. No formal control effectiveness or ISO/IEC 27001 conformity is claimed. No future HOST-01 or AUTO-01 implementation is implied.
+**Disposition:** Scoped operational commissioning checkpoint passed, including the previously outstanding reboot gate. Final system acceptance remains open for extended stability/combined-load and sleep/resume, remaining peripherals, applicable hardening, fresh denied-path/off-site checks and independent recovery. No formal control effectiveness or ISO/IEC 27001 conformity is claimed. No future shared-services platform or automation platform implementation is implied.
 
-## Entry 008 — Atlas v1 remote administration (2026-12-19)
+## Entry 008 — legacy server remote administration (2026-12-19)
 
-Used MAIN-01's existing SSH client and authorized private-overlay access to commission Atlas USB Gigabit Ethernet. SSH stayed available through the controlled Ethernet-to-Wi-Fi fallback and timed Ethernet restoration. Atlas storage and Suricata recovery were separately validated on the server; [owning Atlas evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md) records the results. No MAIN-01 configuration changes or new workstation acceptance tests were implied.
+Used Linux workstation's existing SSH client and authorized private-overlay access to commission legacy server USB Gigabit Ethernet. SSH stayed available through the controlled Ethernet-to-Wi-Fi fallback and timed Ethernet restoration. legacy server storage and Suricata recovery were separately validated on the server; [owning legacy server evidence](https://scott-renny.github.io/journal/legacy-server-wired-network-and-storage-recovery.html) records the results. No Linux workstation configuration changes or new workstation acceptance tests were implied.
 
 ## Entry 009 — Engineering toolkit and final commissioning health checkpoint (2026-12-19)
 
@@ -293,7 +294,7 @@ The owner completed the scoped engineering-tool commissioning on the existing Li
 | Ollama | 0.40.24, SHA-256 verified release archive; dedicated non-login service user, GPU access, active and enabled, API bound to loopback only. |
 | Local inference | Qwen3:4b (2.5 GB downloaded; 3.2 GB runtime, 4096 context, 100% GPU in ollama ps); synthetic least-privilege prompt answered. RTX 3050 6 GB observed at 44°C and 3730/6144 MiB total usage during the test. No real SOC data used. |
 | Hybrid inference | Cloud capability enabled per owner direction; device sign-in linked successfully. gpt-oss:20b-cloud returned HTTP 402; cloud inference is not validated and no subscription or spending is approved. |
-| Conftest | 0.71.1 with OPA 1.21.1; SHA-256 matched on both systems, upstream GitHub artifact provenance verified on LT-01 against the release tag and workflow, then the same digest checked on MAIN-01. Temporary synthetic policy accepted explicitly unprivileged JSON and rejected privileged or missing configuration. No production enforcement or container deployment. |
+| Conftest | 0.71.1 with OPA 1.21.1; SHA-256 matched on both systems, upstream GitHub artifact provenance verified on Windows endpoint against the release tag and workflow, then the same digest checked on Linux workstation. Temporary synthetic policy accepted explicitly unprivileged JSON and rejected privileged or missing configuration. No production enforcement or container deployment. |
 
 Warnings during the isolated Ansible test were non-blocking (deprecated DSA support and interpreter discovery); no legacy key or configuration change was required. Conftest is a reusable policy-as-code prerequisite, not a completed compliance audit. Keep Terraform as the approved learning exception, with OpenTofu preferred for future production use.
 

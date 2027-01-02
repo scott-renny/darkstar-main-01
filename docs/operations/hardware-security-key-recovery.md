@@ -1,13 +1,14 @@
 # Hardware Security-Key Recovery
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 **Status:** Enrollment partially verified; recovery drill planned  
-**Owner:** MAIN-01 Identity Owner  
+**Owner:** Linux workstation Identity Owner  
 **Version:** 0.2  
 **Last reviewed:** 2026-12-20
 
 ## Purpose
 
-Enroll and recover phishing-resistant authentication on MAIN-01 without creating a single-key lockout or publishing account-registration details.
+Enroll and recover phishing-resistant authentication on Linux workstation without creating a single-key lockout or publishing account-registration details.
 
 ## Enrollment baseline
 

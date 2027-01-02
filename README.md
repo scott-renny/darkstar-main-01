@@ -1,8 +1,5 @@
 <div align="center">
 
-**Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
-
-
 # Linux Engineering Workstation
 ### Linux Mint Cinnamon workstation and engineering control node
 
@@ -13,7 +10,7 @@
 
 </div>
 
-This repository documents primary Linux engineering workstation, the Linux engineering workstation and administration/control system for the DARKSTAR environment. It continues the earlier Project Cerberus build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Scoped engineering commissioning passed December 19; formal acceptance and risk-based hardening remain open.
+This repository documents the primary Linux engineering workstation and its role as an administration and engineering control system within the DARKSTAR environment. It continues the earlier workstation build record. The system is assembled, Linux Mint is installed with full-disk encryption, and the desktop is operating. Scoped engineering commissioning passed December 19; formal acceptance and risk-based hardening remain open.
 
 ## Current baseline
 
@@ -70,11 +67,11 @@ Based on the documented December 19 commissioning checkpoint, not a new live aud
 
 ChatGPT Desktop, Slack, VS Code, Git, VLC, Discord, OBS Studio, Flameshot, LibreOffice, GitHub CLI, AWS CLI, Azure CLI, Tailscale, Virtual Machine Manager/QEMU/KVM, Claude Desktop, Claude Code, OpenRGB, Timeshift, Nmap, and Zenmap are recorded as installed or verified. See the detailed deployment record for versions and limits.
 
-Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during the December 5–6 session. Tailscale was authenticated, and scoped SSH access and denial checks were recorded. GitHub SSH and CLI sign-in and a repository clone were verified. Claude permissions and cloud sign-ins or functional checks remain open. DBeaver, Remmina, and Nextcloud Desktop with Nemo integration were recorded installed, with Nextcloud connectivity and synchronization tested after correcting certificate trust and a stale antivirus socket bind. Docker Engine and Compose are installed for the commissioned four-provider Floci lab; shared homelab services and centralized SOC/security remain designated for planned shared-services host.
+Google Cloud CLI, native Steam, OpenSSH Server, and nvme-cli were added during the December 5–6 session. Tailscale was authenticated, and scoped SSH access and denial checks were recorded. GitHub SSH and CLI sign-in and a repository clone were verified. Claude permissions and cloud sign-ins or functional checks remain open. DBeaver, Remmina, and Nextcloud Desktop with Nemo integration were recorded installed, with Nextcloud connectivity and synchronization tested after correcting certificate trust and a stale antivirus socket bind. Docker Engine and Compose are installed for the commissioned four-provider Floci lab; shared household services and centralized security operations are reserved for the planned shared-services platform.
 
 ## December 19 operational checkpoint
 
-Package integrity passed, no upgrades or failed units were reported, and Secure Boot was enabled. The SSH readiness fix was validated through a Tailscale service restart; Wazuh joined the existing Atlas manager and delivered telemetry. Auditd is active without custom rules or Wazuh collection. A subsequent controlled full reboot passed: SSH, Tailscale, Docker, Wazuh and auditd active/enabled; five Floci containers started; Secure Boot enabled, zero failed units; manager-side FIM and 32 new alerts received. Independent recovery, extended stability and formal risk-based hardening remain open. See the [commissioning journal](docs/build/commissioning-journal.md).
+Package integrity passed, no upgrades or failed units were reported, and Secure Boot was enabled. The SSH readiness fix was validated through a Tailscale service restart; Wazuh joined the existing central security manager on the legacy server and delivered telemetry. Auditd is active without custom rules or Wazuh collection. A subsequent controlled full reboot passed: SSH, Tailscale, Docker, Wazuh and auditd active/enabled; five Floci containers started; Secure Boot enabled, zero failed units; manager-side FIM and 32 new alerts received. Independent recovery, extended stability and formal risk-based hardening remain open. See the [commissioning journal](docs/build/commissioning-journal.md).
 
 ## Scope and next work
 
@@ -116,11 +113,11 @@ Both LUKS passphrases passed slot-specific tests, and the NVMe SMART reading sho
 
 This repository is public. Do not add passwords, recovery keys, serial numbers, order numbers, public IPs, private network details, unredacted host configuration, or unsanitized screenshots. See [SECURITY.md](SECURITY.md).
 
-Windows endpoint counterpart: Windows endpoint — Windows administration and shared cloud learning.
+Windows endpoint counterpart: a separate Windows engineering endpoint for administration and shared cloud learning.
 
 ## Local AI evaluation and planned integration
 
-The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses primary workstation for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Ollama 0.40.24 is installed on the current hardware using a dedicated service account and loopback-only API; Qwen3:4b answered a synthetic prompt with 100% GPU allocation (4096 context). Hybrid capability is enabled but the cloud test returned HTTP 402; no paid access or real telemetry processing is approved. No dedicated AI SOC deployment or continuous SOC server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [planned shared-services host](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. primary workstation is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.
+The [AI-assisted SOC integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) uses primary workstation for bounded synthetic-data evaluation only, subject to existing commissioning and model/runtime license checks. Ollama 0.40.24 is installed on the current hardware using a dedicated service account and loopback-only API; Qwen3:4b answered a synthetic prompt with 100% GPU allocation (4096 context). Hybrid capability is enabled but the cloud test returned HTTP 402; no paid access or real telemetry processing is approved. No dedicated AI SOC deployment or continuous SOC server duty is claimed. BISHOP is in owner-led development; no deployed interface has been established. [planned shared-services platform](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) is the intended centralized host for the whole-environment SOC/security stack, including AI-assisted SOC; product, model, sizing and deployment remain undecided. primary workstation is an evaluation candidate, not an assigned SOC host. Independent recovery remains dependent on DRP.
 
 ## Risk-based hardening lab support (December 19)
 
@@ -128,9 +125,9 @@ The [DARKSTAR-LABS integrated security validation plan](https://github.com/scott
 
 ## December 21–22 Wazuh 5 checkpoint
 
-Agent 5.0.0 matches the Atlas manager; connected and transmitting after targeted removal of old installer, repository/key and migration files. ClamAV daemon and updater, auditd, SSH and overlay services remained active. Active configuration was validated and preserved; the Linux package hold requires coordinated signed maintenance. [Agent health runbook](docs/operations/wazuh-agent-health.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+Agent 5.0.0 matches the legacy server manager; connected and transmitting after targeted removal of old installer, repository/key and migration files. ClamAV daemon and updater, auditd, SSH and overlay services remained active. Active configuration was validated and preserved; the Linux package hold requires coordinated signed maintenance. [Agent health runbook](docs/operations/wazuh-agent-health.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
 
-December 22: primary workstation remained one of the three agents with recent central telemetry after Atlas maintenance. No additional workstation hardening or recovery test is claimed. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+December 22: primary workstation remained one of the three agents with recent central telemetry after legacy server maintenance. No additional workstation hardening or recovery test is claimed. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
 
 ## December 26–27 passive IDS acceptance
 

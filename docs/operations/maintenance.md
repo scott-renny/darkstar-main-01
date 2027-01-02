@@ -1,4 +1,5 @@
 # Maintenance Log
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 | Date | Change or maintenance | Reason | Verification | Rollback notes |
 |---|---|---|---|---|
@@ -16,4 +17,4 @@
 
 ## Procedures
 
-Use the [MAIN-01 Operations Runbooks](README.md) for governed update, recovery, monitoring, containment, graphics, and identity procedures. Planned procedures remain unvalidated until their stated gates pass; Floci is operational within its documented scope.
+Use the [Linux workstation Operations Runbooks](README.md) for governed update, recovery, monitoring, containment, graphics, and identity procedures. Planned procedures remain unvalidated until their stated gates pass; Floci is operational within its documented scope.

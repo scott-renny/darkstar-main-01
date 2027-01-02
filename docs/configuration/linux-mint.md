@@ -1,6 +1,7 @@
 # Linux Mint Cinnamon Deployment Record
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-**System:** DARKSTAR-MAIN-01  
+**System:** Linux workstation  
 **Install period:** 2026-11-29  
 **Current recorded state:** Linux Mint desktop installed and operating; commissioning remains incomplete.
 
@@ -10,7 +11,7 @@ The Linux Mint 22.3 Cinnamon ISO checksum and Rufus 4.16 signature were verified
 
 ## Installation and storage
 
-Linux Mint 22.3 Cinnamon was installed on the 1 TB NVMe with full-disk encryption (LUKS) and LVM. The system hostname is `darkstar-main-01`.
+Linux Mint 22.3 Cinnamon was installed on the 1 TB NVMe with full-disk encryption (LUKS) and LVM. The system hostname is `WORKSTATION_HOSTNAME`.
 
 | Partition or volume | Recorded size | Format or role |
 |---|---:|---|
@@ -58,7 +59,7 @@ Confirmed installed or verified in the available record:
 
 GitHub CLI was installed. At initial deployment, GitHub, AWS, Azure, Tailscale, and Claude authentication/MCP permissions were pending.
 
-Setup issues: the first Slack download was an RPM and was not suitable for Mint; it was replaced with the `.deb` package and installed. VS Code was first downloaded as a tarball; the official `.deb` package path was then used and VS Code was confirmed installed. DBeaver search returned “no matching packages”; no DBeaver installation was confirmed in that initial pass. Docker was intentionally deferred for HOST-01. Final status for Nextcloud/FileZilla, Remmina, and several reviewed utilities was unresolved at that cutoff.
+Setup issues: the first Slack download was an RPM and was not suitable for Mint; it was replaced with the `.deb` package and installed. VS Code was first downloaded as a tarball; the official `.deb` package path was then used and VS Code was confirmed installed. DBeaver search returned “no matching packages”; no DBeaver installation was confirmed in that initial pass. Docker was intentionally deferred for shared-services platform. Final status for Nextcloud/FileZilla, Remmina, and several reviewed utilities was unresolved at that cutoff.
 
 ## KVM and recovery snapshot
 
@@ -82,4 +83,4 @@ The latest inventory confirmed the existing Linux Mint 22.3 baseline, kernel 7.0
 
 ## December 19 engineering toolkit follow-up
 
-Terraform 1.17.3 and PowerShell 7.7.1 installed through signed scoped APT sources; package integrity and runtime checks passed. Ansible core 2.21.7 installed in an isolated pipx environment and a local ping succeeded without changes. Conftest 0.71.1 installed from the verified release archive (upstream provenance verified on LT-01); synthetic positive and negative policy tests passed. Ollama 0.40.24 installed from checksum-verified release archive as a dedicated enabled service, bound to loopback; local Qwen3 4B inference passed on GPU. Cloud sign-in linked, inference returned HTTP 402. Final package/service checks passed. See [Entry 009](../build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19). This does not complete formal hardening, independent recovery or broader acceptance.
+Terraform 1.17.3 and PowerShell 7.7.1 installed through signed scoped APT sources; package integrity and runtime checks passed. Ansible core 2.21.7 installed in an isolated pipx environment and a local ping succeeded without changes. Conftest 0.71.1 installed from the verified release archive (upstream provenance verified on Windows endpoint); synthetic positive and negative policy tests passed. Ollama 0.40.24 installed from checksum-verified release archive as a dedicated enabled service, bound to loopback; local Qwen3 4B inference passed on GPU. Cloud sign-in linked, inference returned HTTP 402. Final package/service checks passed. See [Entry 009](../build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19). This does not complete formal hardening, independent recovery or broader acceptance.

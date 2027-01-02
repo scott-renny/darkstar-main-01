@@ -1,4 +1,5 @@
 # Linux Mint Update and Rollback
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 **Status:** Planned — routine updates have passed scoped checks; full rollback and independent recovery remain unvalidated.
 
@@ -39,4 +40,4 @@ Apply Linux Mint, Ubuntu-base, kernel, Flatpak, firmware, and approved third-par
 
 ## December 19 observed recovery
 
-A Tailscale package update exposed an SSH bind race when the configured overlay address was not ready. The SSH service now has a bounded overlay-address readiness check. After a deliberate Tailscale restart, the check completed and restricted SSH recovered; authorized LT-01 login passed. A subsequent controlled full reboot passed: authorized SSH, all core services and Wazuh telemetry recovered. Rollback remains untested. Before future network or remote-access changes, retain console access, confirm the intended listener and rerun the scoped remote connection and denied-path tests. See the [commissioning journal](../build/commissioning-journal.md).
+A Tailscale package update exposed an SSH bind race when the configured overlay address was not ready. The SSH service now has a bounded overlay-address readiness check. After a deliberate Tailscale restart, the check completed and restricted SSH recovered; authorized Windows endpoint login passed. A subsequent controlled full reboot passed: authorized SSH, all core services and Wazuh telemetry recovered. Rollback remains untested. Before future network or remote-access changes, retain console access, confirm the intended listener and rerun the scoped remote connection and denied-path tests. See the [commissioning journal](../build/commissioning-journal.md).

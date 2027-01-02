@@ -1,7 +1,7 @@
 # Current requirements — December 13, 2026
 > **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-Linux workstation is the Linux Mint Cinnamon daily engineering workstation for DARKSTAR SYSTEMS: development, administration, cloud labs, documentation, creative work and later streaming. Right-size now, expand only for demonstrated need. No Kubernetes cluster or permanent household hosting on this workstation.
+The Linux Mint Cinnamon workstation serves as the daily engineering workstation for DARKSTAR SYSTEMS: development, administration, cloud labs, documentation, creative work and later streaming. Right-size now, expand only for demonstrated need. No Kubernetes cluster or permanent household hosting on this workstation.
 
 Installed baseline: Ryzen 5 9600X, MSI MAG B850 Tomahawk MAX WiFi, 32 GB DDR5, Samsung 9100 PRO 1 TB, RTX 3050 6 GB, MSI A15 360 cooler, RM850e and MUSETEX case. RTX 3060 12 GB is a staged future upgrade. Two 1080p displays are operational; further displays are optional.
 

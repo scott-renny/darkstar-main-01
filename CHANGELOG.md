@@ -1,4 +1,5 @@
 # Changelog
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 ## 2026-12-27 — Selective IPS acceptance
 
@@ -6,17 +7,17 @@
 
 ## 2026-12-27 — Scoped passive IDS production acceptance
 
-- Suricata 8.0.9 passive capture, 53,821 restored production rules, controlled local/central 0 negative and 3 positive with exact sensor attribution, native log reopening and transactional known-good recovery validated. Boot and maintenance activation passed; actual reboot and first unattended MAIN run pending. [Record](docs/operations/suricata-ids-acceptance-2026-12-27.md).
+- Suricata 8.0.9 passive capture, 53,821 restored production rules, controlled local/central 0 negative and 3 positive with exact sensor attribution, native log reopening and transactional known-good recovery validated. Boot and maintenance activation passed; actual reboot and first unattended Linux workstation maintenance run pending. [Record](docs/operations/suricata-ids-acceptance-2026-12-27.md).
 
 
 ## 2026-12-21 — Wazuh 5 production acceptance
 
 - Coordinated Wazuh 5 agent migration, ClamAV telemetry and package hold verified; retired legacy package source and identified rollback/installer files. Active configuration and service health preserved.
 
-**Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
+**Repository identity — December 13, 2026:** The original workstation build repository was renamed to align with DARKSTAR SYSTEMS. Its project history was preserved; this was not a replacement build. Historical references remain valid for their original period.
 
 
-All notable changes to the DARKSTAR-MAIN-01 build and commissioning record are documented here.
+All notable changes to the Linux workstation build and commissioning record are documented here.
 
 ## [Unreleased]
 
@@ -29,7 +30,7 @@ All notable changes to the DARKSTAR-MAIN-01 build and commissioning record are d
 - Added Floci operational record and December 13 commissioning checkpoint.
 
 - Recorded the December 5–6 SSH validation, Bitwarden agent troubleshooting, interim Tailscale policy, LUKS slot tests, cloud/Steam additions, and NVMe SMART results.
-- Added a detailed MAIN-01 commissioning journal covering the build through December 5, including symptoms, troubleshooting actions, fixes, verification, and unresolved tests.
+- Added a detailed Linux workstation commissioning journal covering the build through December 5, including symptoms, troubleshooting actions, fixes, verification, and unresolved tests.
 - Added desktop/display documentation for the LightDM monitor-order fix and OpenRGB limitations.
 
 ### Changed

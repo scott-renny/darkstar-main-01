@@ -1,11 +1,12 @@
 # Version and Lifecycle History
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-**Repository identity — December 13, 2026:** The existing Project Cerberus repository was renamed to `darkstar-main-01` to match DARKSTAR SYSTEMS. This is the same project and repository history, not a replacement build. Historical Cerberus references remain valid for their original period.
+**Repository identity — December 13, 2026:** The original workstation repository was renamed to align with DARKSTAR SYSTEMS. Its project history was preserved; this was not a replacement build. Historical references remain valid for their original period.
 
 
-## DARKSTAR-MAIN-01 — initial deployed and commissioning baseline
+## Linux workstation — initial deployed and commissioning baseline
 
-The former Project Cerberus workstation project now documents DARKSTAR-MAIN-01, the Linux engineering workstation and administration/control node for the DARKSTAR ecosystem.
+The original workstation build record documents the Linux engineering workstation and its administration/control role within DARKSTAR SYSTEMS.
 
 ### Installed initial hardware
 
@@ -57,4 +58,4 @@ Earlier versions described Fedora KDE, Ryzen 9 9900X, 64 GB RAM, 2 TB NVMe, and 
 
 ## Future work
 
-The staged RTX 3060 upgrade, broader display plan, ecosystem administration, secure access, independent recovery, and streaming remain future work. Docker is installed on MAIN-01 for Floci; household hosting remains planned for HOST-01.
+The staged RTX 3060 upgrade, broader display plan, ecosystem administration, secure access, independent recovery, and streaming remain future work. Docker is installed on Linux workstation for Floci; household hosting remains planned for shared-services platform.

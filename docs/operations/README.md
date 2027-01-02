@@ -1,6 +1,7 @@
-# MAIN-01 Operations Runbooks
+# Linux workstation Operations Runbooks
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-These procedures govern recurring maintenance, recovery, monitoring, and incident actions for the Linux Mint Cinnamon workstation. MAIN-01 is operational; planned procedures remain unvalidated until their gates pass.
+These procedures govern recurring maintenance, recovery, monitoring and incident actions for the Linux Mint Cinnamon workstation. The workstation is operational; planned procedures remain unvalidated until their gates pass.
 
 ## Status model
 
@@ -9,7 +10,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 | Planned | Procedure is documented before the platform is available |
 | Draft | Platform exists and the procedure is ready for a controlled test |
 | Lab Validated | Positive, failure, and recovery paths passed with sanitized evidence |
-| Operational | Approved for routine MAIN-01 use |
+| Operational | Approved for routine Linux workstation use |
 | Retired | Superseded or no longer applicable |
 
 ## Runbooks
@@ -31,7 +32,7 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 - Never publish credentials, recovery material, serial numbers, private addresses, enrollment secrets, or raw system exports.
 - Stop when the target device, storage device, package transaction, or recovery point is uncertain.
 - Preserve evidence before destructive repair when compromise is possible.
-- Keep MAIN-01-specific commands here and link to them from the wider DARKSTAR incident playbooks.
+- Keep Linux workstation-specific commands here and link to them from the wider DARKSTAR incident playbooks.
 
 ## Engineering toolkit checkpoint
 
@@ -45,4 +46,4 @@ These procedures govern recurring maintenance, recovery, monitoring, and inciden
 
 [Scoped IPS acceptance](selective-ips-acceptance-2026-12-27.md) records the subsequent controlled prevention and reboot validation; further enforcement requires separate authorization.
 
-[December 28 central capacity and telemetry review](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh-capacity-audit-2026-12-28.md) identified sensor-specific alert concentration for follow-up. No local rule or configuration change; verify representative local evidence before further tuning.
+[December 28 central capacity and telemetry review](https://scott-renny.github.io/journal/) identified sensor-specific alert concentration for follow-up. No local rule or configuration change; verify representative local evidence before further tuning.

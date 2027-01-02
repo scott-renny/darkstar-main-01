@@ -1,15 +1,16 @@
 # Decision Log
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 ## Current decisions — December 13, 2026
 
-The original ADRs below are historical. ADR-003 through 007, 010–013 and the earlier display/cluster assumptions are superseded by DARKSTAR MAIN-01's right-sized deployment. ADR-014 PSU is installed; ADR-015 UPS acquisition is unconfirmed. Current hardware and scope are in [requirements](requirements.md) and [parts list](parts-list.md). Local Docker for Floci is approved; no Kubernetes cluster. Tailscale remains interim until NetBird migration. Independent recovery awaits DRP. ARES is a separate planned two-host lab, not an approved reuse of the old desktop.
+The original ADRs below are historical. ADR-003 through 007, 010–013 and the earlier display/cluster assumptions are superseded by the right-sized Linux workstation deployment within DARKSTAR SYSTEMS. ADR-014 PSU is installed; ADR-015 UPS acquisition is unconfirmed. Current hardware and scope are in [requirements](requirements.md) and [parts list](parts-list.md). Local Docker for Floci is approved; no Kubernetes cluster. Tailscale remains interim until NetBird migration. Independent recovery awaits DRP. ARES is a separate planned two-host lab, not an approved reuse of the old desktop.
 
 ## Historical ADRs
 
 ## ADR-001: Build rather than buy
 
 **Status:** Accepted  
-**Decision:** Build Cerberus from individually selected components.  
+**Decision:** Build original workstation project from individually selected components.  
 **Reason:** Available prebuilt systems forced unacceptable compromises in display capacity, expansion, cooling, power quality, component transparency, and upgradeability.
 
 ## ADR-002: Use Linux Mint Cinnamon
@@ -18,29 +19,29 @@ The original ADRs below are historical. ADR-003 through 007, 010–013 and the e
 **Decision:** Linux Mint Cinnamon replaces the earlier Windows 11 host plan.  
 **Reason:** Linux Mint supports the Linux engineering, cybersecurity, container, automation, Kubernetes, cloud, and learning objectives. Cinnamon is well suited to the six-display workflow.
 
-## ADR-003: Make Cerberus the engineering and COC control platform
+## ADR-003: Make original workstation project the engineering and COC control platform
 
 **Status:** **Locked**  
-**Decision:** Cerberus is the interactive Linux engineering workstation, trusted COC operator station, and Ansible/IaC control node.  
-**Reason:** Permanent services already have dedicated systems. Cerberus should manage them without becoming another always-on server.
+**Decision:** original workstation project is the interactive Linux engineering workstation, trusted COC operator station, and Ansible/IaC control node.  
+**Reason:** Permanent services already have dedicated systems. original workstation project should manage them without becoming another always-on server.
 
-## ADR-004: Consolidate Project Hydra into Cerberus
+## ADR-004: Consolidate Project Hydra into original workstation project
 
 **Status:** Accepted  
-**Decision:** Discontinue Hydra as a standalone project and move its intended desktop/workspace scope into Cerberus.  
+**Decision:** Discontinue Hydra as a standalone project and move its intended desktop/workspace scope into original workstation project.  
 **Reason:** Cinnamon desktop design, display topology, automation, hardening, and platform deployment must be engineered together. Hydra had not reached implementation, so no code migration is required.
 
 ## ADR-005: Keep Project Hermes separate
 
 **Status:** Accepted  
 **Decision:** Keep Hermes as the Windows 11 laptop automation project.  
-**Reason:** Hermes remains appropriate for Windows and PowerShell. Cerberus requires Linux Mint-native configuration rather than a forced port.
+**Reason:** Hermes remains appropriate for Windows and PowerShell. original workstation project requires Linux Mint-native configuration rather than a forced port.
 
 ## ADR-006: Repurpose the retired workstation as Ares V1
 
 **Status:** Accepted direction  
-**Decision:** After Cerberus is accepted, retire the current Windows 10 workstation from primary duty and reuse its hardware as Ares V1.  
-**Reason:** This extends the hardware lifecycle and separates specialized or isolated workloads from Cerberus.
+**Decision:** After original workstation project is accepted, retire the current Windows 10 workstation from primary duty and reuse its hardware as Ares V1.  
+**Reason:** This extends the hardware lifecycle and separates specialized or isolated workloads from original workstation project.
 
 ## ADR-007: Use the AMD Ryzen 9 9900X
 
@@ -91,13 +92,13 @@ The original ADRs below are historical. ADR-003 through 007, 010–013 and the e
 
 **Status:** **Locked; purchase pending**  
 **Decision:** CyberPower CP1500PFCLCD, 1500 VA / 1000 W.  
-**Reason:** Pure-sine-wave output, AVR, monitoring, and controlled shutdown suit the workstation. Cerberus, essential displays, and selected networking—not the entire lab—will use its battery-backed outlets.
+**Reason:** Pure-sine-wave output, AVR, monitoring, and controlled shutdown suit the workstation. original workstation project, essential displays, and selected networking—not the entire lab—will use its battery-backed outlets.
 
 ## ADR-016: Make virtualization optional
 
 **Status:** Accepted  
 **Decision:** Install KVM/QEMU and virt-manager only when a defined temporary workstation use case exists.  
-**Reason:** Ares and other dedicated systems own specialized workloads; Cerberus is not the primary VM host.
+**Reason:** Ares and other dedicated systems own specialized workloads; original workstation project is not the primary VM host.
 
 ## ADR-017: Configure streaming last
 

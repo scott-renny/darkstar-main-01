@@ -1,13 +1,14 @@
 # Endpoint Isolation and Reconnection
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 **Status:** Planned  
-**Owner:** DARKSTAR incident owner and MAIN-01 Operations  
+**Owner:** DARKSTAR incident owner and Linux workstation Operations  
 **Version:** 0.1  
 **Last reviewed:** 2026-08-14
 
 ## Purpose
 
-Isolate MAIN-01 during suspected compromise without destroying evidence, then reconnect it only after an approved integrity and recovery decision.
+Isolate Linux workstation during suspected compromise without destroying evidence, then reconnect it only after an approved integrity and recovery decision.
 
 ## Isolation
 

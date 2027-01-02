@@ -1,7 +1,8 @@
 # Backup, Encrypted Recovery, and Rebuild
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
 **Status:** Planned  
-**Owner:** MAIN-01 Operations  
+**Owner:** Linux workstation Operations  
 **Version:** 0.1  
 **Last reviewed:** 2026-12-13
 
@@ -9,7 +10,7 @@ Independent backup implementation awaits the DARKSTAR-GRC disaster recovery plan
 
 ## Purpose
 
-Protect approved MAIN-01 data, validate isolated restoration, recover access to LUKS-protected storage, and rebuild the workstation from a trusted baseline when integrity cannot be established.
+Protect approved Linux workstation data, validate isolated restoration, recover access to LUKS-protected storage, and rebuild the workstation from a trusted baseline when integrity cannot be established.
 
 ## Scope
 

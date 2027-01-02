@@ -1,6 +1,7 @@
 # Milestones
+> **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-**System:** DARKSTAR-MAIN-01  
+**System:** Linux workstation  
 **Status:** Installed desktop; scoped engineering commissioning passed; final acceptance and hardening open.  
 **Evidence baseline:** User-confirmed work through 2026-12-19. See the [December 5–6 commissioning follow-up](../build/commissioning-journal.md#entry-002--security-configuration-and-validation).
 
@@ -46,7 +47,7 @@
 - [x] Verify GitHub SSH and CLI authentication and clone a repository from the workstation.
 - [x] Verify Nextcloud sync and non-root Wireshark capture.
 - [ ] Validate DBeaver and Remmina workflows.
-- [x] Install Docker and commission Floci; shared homelab hosting and centralized SOC/security remain planned for HOST-01.
+- [x] Install Docker and commission Floci; shared homelab hosting and centralized SOC/security remain planned for shared-services platform.
 
 ## 4. Recovery and system protection
 
@@ -76,8 +77,8 @@
 - [x] Verify key-based access from the designated laptop to the workstation and record the scoped denial tests.
 - [x] Verify direct key-based access to the legacy server from the workstation and laptop.
 - [ ] Revisit the legacy compatibility grant and evaluate the planned NetBird migration.
-- [x] MAIN-01 Wi-Fi and Atlas connectivity verified; Ethernet reassigned to Atlas pending HOST-01.
-- [ ] Complete the Windows 10 data audit and migration after MAIN-01 commissioning.
+- [x] Linux workstation Wi-Fi and legacy server connectivity verified; Ethernet reassigned to legacy server pending shared-services platform.
+- [ ] Complete the Windows 10 data audit and migration after Linux workstation commissioning.
 - [ ] Configure streaming after core stability and security acceptance.
 - [ ] Complete acceptance review and document cutover readiness.
 

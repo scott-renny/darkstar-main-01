@@ -6,7 +6,7 @@
 **Version:** 0.3  
 **Last reviewed:** 2026-12-21
 
-Linux workstation is enrolled with the interim legacy server Wazuh 5 manager. Agent 5.0.0 matches the manager and is held to avoid uncoordinated upgrades. The approved native HTTPS agent path replaces legacy agent transport; legacy 4.x repository/key removed. Use only verified vendor-signed manager-compatible packages and coordinated maintenance; do not enable the retired listener or follow the historical 4.x enrollment procedure.
+The Linux workstation is enrolled with the Wazuh 5 manager running on the legacy server. Agent 5.0.0 matches the manager and is held to avoid uncoordinated upgrades. The approved native HTTPS agent path replaces legacy agent transport; legacy 4.x repository/key removed. Use only verified vendor-signed manager-compatible packages and coordinated maintenance; do not enable the retired listener or follow the historical 4.x enrollment procedure.
 
 ## Purpose
 

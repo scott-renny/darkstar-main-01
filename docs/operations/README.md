@@ -1,7 +1,7 @@
 # Linux workstation Operations Runbooks
 > **Public sanitization notice:** Internal hostnames, SSH aliases and retired system codenames have been replaced with role descriptions or placeholders such as `WORKSTATION_HOSTNAME`, `WINDOWS_ENDPOINT_HOSTNAME`, `LEGACY_SERVER_HOSTNAME` and `LEGACY_SERVER_SSH_ALIAS`. Command examples containing placeholders are illustrative and are **not executable as published**. Use private operational records for live actions and verify the target, scope, rollback and authorization first.
 
-These procedures govern recurring maintenance, recovery, monitoring, and incident actions for the Linux Mint Cinnamon workstation. Linux workstation is operational; planned procedures remain unvalidated until their gates pass.
+These procedures govern recurring maintenance, recovery, monitoring and incident actions for the Linux Mint Cinnamon workstation. The workstation is operational; planned procedures remain unvalidated until their gates pass.
 
 ## Status model
 
